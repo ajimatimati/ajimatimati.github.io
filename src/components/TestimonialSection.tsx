@@ -109,7 +109,7 @@ export function TestimonialSection() {
           WHO
         </span>
         <span className="inline-block min-w-[110px] text-[24px] font-medium tracking-tight text-slate-900">
-          IncogniHealth
+          IncogniCare
         </span>
       </div>
 

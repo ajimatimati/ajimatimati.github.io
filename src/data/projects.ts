@@ -3,7 +3,8 @@ const base = import.meta.env.BASE_URL;
 export interface MarqueeProject {
   id: string;
   title: string;
-  image: string;
+  video: string;
+  poster: string;
   alt: string;
 }
 
@@ -12,7 +13,8 @@ export interface FeaturedProject {
   name: string;
   description: string;
   stack: string[];
-  image: string;
+  video: string;
+  poster: string;
   alt: string;
   liveUrl?: string;
   repoUrl?: string;
@@ -20,75 +22,118 @@ export interface FeaturedProject {
 
 export const MARQUEE_PROJECTS: MarqueeProject[] = [
   {
-    id: 'stemulus-live',
+    id: 'sore',
+    title: 'ṢỌRẸ́ — Yoruba Fashion Maison',
+    video: `${base}videos/sore.mp4`,
+    poster: `${base}projects/sore.webp`,
+    alt: 'ṢỌRẸ́ ready-to-wear Yoruba fashion maison editorial lookbook motion hero',
+  },
+  {
+    id: 'pagestack',
+    title: 'PageStack — 3D Monograph Bookstore',
+    video: `${base}videos/pagestack.mp4`,
+    poster: `${base}projects/pagestack.webp`,
+    alt: 'PageStack interactive 3D floating orbital book globe and dual-currency bookstore',
+  },
+  {
+    id: 'stemulus-kids-tech',
     title: 'STEMulus Kids Tech',
-    image: `${base}projects/stemulus-live.webp`,
-    alt: 'STEMulus Kids Tech live EdTech platform hero with 3D robotics scrub showcase',
+    video: `${base}videos/stemulus.mp4`,
+    poster: `${base}projects/stemulus.webp`,
+    alt: 'STEMulus Kids Tech global coding and robotics mentorship motion platform',
+  },
+  {
+    id: 'incognicare',
+    title: 'IncogniCare — Private Telehealth PWA',
+    video: `${base}videos/incognicare.mp4`,
+    poster: `${base}projects/incognicare.webp`,
+    alt: 'IncogniCare confidential telehealth platform with live biometric privacy telemetry',
   },
   {
     id: 'wetag',
-    title: 'weTag Mobility & Real Estate',
-    image: `${base}projects/wetag.webp`,
-    alt: 'weTag Nigerian urban corridor carpooling and real estate co-ownership platform',
+    title: 'weTag — Mobility & Property Tech',
+    video: `${base}videos/wetag.mp4`,
+    poster: `${base}projects/wetag.webp`,
+    alt: 'weTag Nigerian corridor carpooling, verified housing, and SPV co-ownership platform',
   },
   {
     id: 'kiposetou',
     title: "KiPoseTou' Menuiserie",
-    image: `${base}projects/kiposetou.webp`,
-    alt: "KiPoseTou' Menuiserie luxury bespoke architectural joinery landing page",
+    video: `${base}videos/kiposetou.mp4`,
+    poster: `${base}projects/kiposetou.webp`,
+    alt: "KiPoseTou' Menuiserie kinetic expanding villa portal architectural website",
   },
   {
-    id: 'vice-frame',
-    title: 'Vice Frame Cover Studio',
-    image: `${base}projects/vice-frame.webp`,
-    alt: 'Vice Frame 100% offline multi-panel canvas cover art studio with painterly cel-ink shaders',
+    id: 'cubani',
+    title: 'CUBANI — Culinary & Baking Institute',
+    video: `${base}videos/cubani.mp4`,
+    poster: `${base}projects/cubani.webp`,
+    alt: 'CUBANI Culinary, Baking and Nutrition Institute cinematic gallery platform',
   },
   {
-    id: 'toonhub',
-    title: 'TOONHUB 3D Figurines',
-    image: `${base}projects/toonhub.webp`,
-    alt: 'TOONHUB 3D character figurines interactive storefront hero',
-  },
-  {
-    id: 'stemulus-studio',
-    title: 'STEMulus Robotics IDE',
-    image: `${base}projects/stemulus-studio.webp`,
-    alt: 'STEMulus Studio interactive Mars Rover block-to-Python coding simulation IDE',
-  },
-  {
-    id: 'olamartin',
-    title: 'OLa Martin AI Engine',
-    image: `${base}projects/olamartin.webp`,
-    alt: 'OLa Martin futuristic AI website and custom business email generator',
-  },
-  {
-    id: 'interactive-lessons',
-    title: 'STEMulus Interactive Learning Portal',
-    image: `${base}projects/interactive-lessons.webp`,
-    alt: 'STEMulus Interactive Coding Slide Decks portal with 7 tracks and 46 slide decks',
+    id: 'errand-global',
+    title: 'Errand Global Real Estate',
+    video: `${base}videos/errand-global.mp4`,
+    poster: `${base}projects/errand-global.webp`,
+    alt: 'Errand Global Real Estate architectural property investment platform in Ibadan',
   },
 ];
 
 export const FEATURED_PROJECTS: FeaturedProject[] = [
   {
-    id: 'stemulus-live',
+    id: 'sore',
+    name: 'ṢỌRẸ́',
+    description:
+      'Luxury ready-to-wear Yoruba fashion maison celebrating Abeokuta Adire craftsmanship, sculptural editorial lookbooks, and private Lagos studio fittings.',
+    stack: ['Editorial Commerce', 'Motion Lookbook', 'Responsive UI'],
+    video: `${base}videos/sore.mp4`,
+    poster: `${base}projects/sore.webp`,
+    alt: 'ṢỌRẸ́ Nigerian fashion maison motion hero showcasing Adire couture volumes',
+    liveUrl: 'https://sore.ellomas.com/',
+  },
+  {
+    id: 'pagestack',
+    name: 'PageStack',
+    description:
+      'Curated digital monograph bookstore engineered around a live interactive 3D floating orbital book globe, shelf scrubber, and instant dual-currency NGN / USD checkout.',
+    stack: ['Interactive 3D UI', 'JavaScript', 'Dual Currency', 'Editorial Systems'],
+    video: `${base}videos/pagestack.mp4`,
+    poster: `${base}projects/pagestack.webp`,
+    alt: 'PageStack 3D floating monograph globe rotating in real time',
+    liveUrl: 'https://pagestack.netlify.app/',
+  },
+  {
+    id: 'stemulus-kids-tech',
     name: 'STEMulus Kids Tech',
     description:
-      'Production EdTech web platform serving families across the US, UK, Canada, and Nigeria — featuring scroll-driven 3D hardware visuals, Student/Tutor/Parent/Affiliate dashboards, and dynamic certificate verification.',
-    stack: ['HTML5', 'CSS3', 'JavaScript', 'GSAP', 'Role Dashboards'],
-    image: `${base}projects/stemulus-live.webp`,
-    alt: 'STEMulus Kids Tech live production hero showing exploded 3D robotics visual and enrollment CTAs',
+      'Educational business platform and global brand experience for 1-on-1 youth coding, robotics, and AI mentorship — pairing flush 3D robotics video storytelling with interactive age-band pathways.',
+    stack: ['Motion Architecture', 'HTML5 Video', 'Role Dashboards', 'Brand Systems'],
+    video: `${base}videos/stemulus.mp4`,
+    poster: `${base}projects/stemulus.webp`,
+    alt: 'STEMulus Kids Tech revamped motion hero with integrated robotics showcase',
     liveUrl: 'https://stemuluskidstech.com/',
     repoUrl: 'https://github.com/ajimatimati/stemulus-web-platform',
+  },
+  {
+    id: 'incognicare',
+    name: 'IncogniCare',
+    description:
+      'Privacy-first digital healthcare PWA built on stateless hashed-PIN identity, encrypted specialist consultations, real-time clinical telemetry, and discreet unmarked pharmacy fulfillment.',
+    stack: ['PWA Architecture', 'Canvas Telemetry', 'Stateless Auth', 'HealthTech'],
+    video: `${base}videos/incognicare.mp4`,
+    poster: `${base}projects/incognicare.webp`,
+    alt: 'IncogniCare calm dark-clinical motion hero with rotating privacy enclave rings',
+    repoUrl: 'https://github.com/ajimatimati/IncorgniHealth',
   },
   {
     id: 'wetag',
     name: 'weTag',
     description:
-      'Real-time Nigerian corridor carpooling, direct-landlord residences, and SPV real-estate co-ownership platform with live Naira fare estimation and 2 Hz spatial telemetry.',
-    stack: ['React', 'TypeScript', 'Node.js', 'Leaflet', 'WebSockets'],
-    image: `${base}projects/wetag.webp`,
-    alt: 'weTag landing page showing the Live Naira Estimator and corridor carpool calculator',
+      'Mobility, verified direct-landlord housing, and trustee-backed SPV property co-ownership platform built for Ibadan, Lagos, and Abuja with live Shapley Naira fare estimation and corridor telemetry.',
+    stack: ['React', 'TypeScript', 'Canvas Telemetry', 'PropTech & Mobility'],
+    video: `${base}videos/wetag.mp4`,
+    poster: `${base}projects/wetag.webp`,
+    alt: 'weTag architectural motion hero with live Naira corridor estimator and vector map',
     liveUrl: 'https://ajimatimati.github.io/wetag/',
     repoUrl: 'https://github.com/ajimatimati/wetag',
   },
@@ -96,57 +141,30 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     id: 'kiposetou',
     name: "KiPoseTou' Menuiserie",
     description:
-      'Architectural editorial web platform for bespoke French wood, PVC, and aluminium joinery — crafted with Cormorant Garamond typography, villa case showcases, and an 11-range filterable catalogue.',
-    stack: ['HTML5', 'CSS3', 'JavaScript', 'Editorial UI'],
-    image: `${base}projects/kiposetou.webp`,
-    alt: "KiPoseTou' Menuiserie dark obsidian and gold architectural hero showcase",
+      'Bespoke French architectural joinery web platform for custom wood, PVC, and aluminium installations — opening with a kinetic expanding villa portal and Qualibat RGE project estimator.',
+    stack: ['Kinetic Motion', 'HTML5 Video', 'Architectural UI', 'SEO / JSON-LD'],
+    video: `${base}videos/kiposetou.mp4`,
+    poster: `${base}projects/kiposetou.webp`,
+    alt: "KiPoseTou' Menuiserie expanding oval villa video portal hero",
   },
   {
-    id: 'stemulus-studio',
-    name: 'STEMulus Studio & Interactive Portal',
+    id: 'cubani',
+    name: 'CUBANI',
     description:
-      'Interactive coding workspace and live curriculum portal pairing a 60 FPS Mars Rover robotics simulator and dual Blocks/Python IDE with 7 live engineering tracks, 46 slide decks, and 322 knowledge quests.',
-    stack: ['Next.js', 'React', 'Tailwind CSS', 'Canvas Simulation'],
-    image: `${base}projects/stemulus-studio.webp`,
-    alt: 'STEMulus Studio Mars Rover coding simulation IDE with telemetry log and mission checklist',
-    liveUrl: 'https://ajimatimati.github.io/interactive-lessons/',
-    repoUrl: 'https://github.com/ajimatimati/interactive-lessons',
-  },
-  {
-    id: 'vice-frame',
-    name: 'Vice Frame Cover Studio',
-    description:
-      '100% offline browser-based multi-panel graphic cover studio featuring interactive drag-to-pan photo cropping, real-time painterly cel-ink poster shaders, multi-aspect presets, and 1-click high-res PNG export.',
-    stack: ['TypeScript', 'HTML5 Canvas', 'Image Shaders', 'Zero-Backend'],
-    image: `${base}projects/vice-frame.webp`,
-    alt: 'Vice Frame offline multi-panel neon cover studio workspace with shader controls',
-    repoUrl: 'https://github.com/ajimatimati/vice-cover-art-studio',
-  },
-  {
-    id: 'toonhub',
-    name: 'TOONHUB',
-    description:
-      'Bold 3D character figurines storefront engineered with layered kinetic display typography, smooth Framer Motion showcase transitions, and razor-sharp product staging.',
-    stack: ['React 19', 'TypeScript', 'Tailwind v4', 'Framer Motion'],
-    image: `${base}projects/toonhub.webp`,
-    alt: 'TOONHUB terracotta and teal 3D character figurines interactive product hero',
-  },
-  {
-    id: 'olamartin',
-    name: 'OLa Martin',
-    description:
-      'Futuristic AI SaaS engine for instant 3D business websites and custom-domain email provisioning with live DNS handshake previews and an interactive configuration studio.',
-    stack: ['React 19', 'TypeScript', 'Tailwind v4', 'GSAP', 'Framer Motion'],
-    image: `${base}projects/olamartin.webp`,
-    alt: 'OLa Martin AI SaaS dark neon hero for 3D website and custom domain business email synthesis',
+      'Culinary, artisanal baking, and clinical nutrition institute crafted as a slow-motion chiaroscuro gallery experience with interactive discipline ateliers and structured cohort admissions.',
+    stack: ['Editorial Motion', 'Canvas Atmosphere', 'Brand Identity', 'Admissions UI'],
+    video: `${base}videos/cubani.mp4`,
+    poster: `${base}projects/cubani.webp`,
+    alt: 'CUBANI Culinary, Baking and Nutrition Institute cinematic hero with artisan photography',
   },
   {
     id: 'errand-global',
     name: 'Errand Global Real Estate',
     description:
-      'Full-stack Ibadan real estate investment portal with verified property listings, dynamic multi-filter search, consultation booking, and a Supabase-powered admin dashboard.',
-    stack: ['JavaScript', 'Supabase', 'SQL', 'Responsive UI'],
-    image: `${base}projects/errand-global.webp`,
-    alt: 'Errand Global Real Estate navy and gold hero showcasing verified properties in Ibadan',
+      'Architectural Ibadan real estate investment platform featuring continuous estate showcase choreography, verified C-of-O title transparency, filterable listings, and site inspection scheduling.',
+    stack: ['JavaScript', 'Supabase', 'Architectural UI', 'Property Filtering'],
+    video: `${base}videos/errand-global.mp4`,
+    poster: `${base}projects/errand-global.webp`,
+    alt: 'Errand Global Real Estate architectural cross-dissolve motion hero',
   },
 ];

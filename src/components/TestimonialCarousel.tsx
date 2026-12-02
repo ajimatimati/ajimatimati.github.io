@@ -23,9 +23,9 @@ const BASE_TESTIMONIALS: Testimonial[] = [
   {
     id: 't2',
     name: 'Dr. Emmanuel Okafor',
-    role: 'Product Lead, IncogniHealth',
+    role: 'Product Lead, IncogniCare',
     quote:
-      'Few developers understand clinical privacy and frontend polish at the same level. Olalekan engineered our multi-role telemedicine PWA with remarkable speed and clarity.',
+      'Few developers understand clinical privacy and frontend polish at the same level. Olalekan engineered our stateless telemedicine PWA with remarkable speed and clarity.',
     avatar:
       'https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=160',
   },

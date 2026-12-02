@@ -106,11 +106,17 @@ export default function App() {
             {duplicatedMarquee.map((item, idx) => (
               <div
                 key={`${item.id}-${idx}`}
-                className="shrink-0 mx-3 rounded-2xl overflow-hidden shadow-lg border border-[#051A24]/8 bg-white"
+                className="shrink-0 mx-3 rounded-2xl overflow-hidden shadow-lg border border-[#051A24]/8 bg-[#051A24]/[0.03]"
               >
-                <img
-                  src={item.image}
-                  alt={item.alt}
+                <video
+                  src={item.video}
+                  poster={item.poster}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  preload="metadata"
+                  aria-label={item.alt}
                   className="h-[280px] md:h-[500px] w-auto aspect-[16/10] object-cover block"
                 />
               </div>

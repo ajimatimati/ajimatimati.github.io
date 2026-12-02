@@ -1,10 +1,50 @@
+import { useEffect, useRef } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { FEATURED_PROJECTS, type FeaturedProject } from '../data/projects';
 import { useInViewAnimation } from '../hooks/useInViewAnimation';
 
 function ProjectItem({ project }: { project: FeaturedProject }) {
-  const { ref, isInView } = useInViewAnimation<HTMLElement>(0.1);
+  const { ref, isInView } = useInViewAnimation<HTMLElement>(0.08);
+  const videoRef = useRef<HTMLVideoElement | null>(null);
   const primaryHref = project.liveUrl ?? project.repoUrl;
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            video.play().catch(() => {});
+          } else {
+            video.pause();
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
+
+  const mediaElement = (
+    <div className="relative w-full aspect-[16/10] overflow-hidden rounded-2xl shadow-lg border border-[#051A24]/8 bg-[#051A24]/[0.03]">
+      <video
+        ref={videoRef}
+        src={project.video}
+        poster={project.poster}
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="metadata"
+        aria-label={project.alt}
+        className="w-full h-full object-cover block transition-transform duration-700 ease-out group-hover:scale-[1.015]"
+      />
+    </div>
+  );
 
   return (
     <article
@@ -58,30 +98,18 @@ function ProjectItem({ project }: { project: FeaturedProject }) {
         </div>
       </div>
 
-      {/* Full-Width Extracted Screenshot */}
+      {/* Full-Width Active Hero Video */}
       {primaryHref ? (
         <a
           href={primaryHref}
           target="_blank"
           rel="noopener noreferrer"
-          className="group block overflow-hidden rounded-2xl shadow-lg border border-[#051A24]/8 bg-[#051A24]/[0.02]"
+          className="group block"
         >
-          <img
-            src={project.image}
-            alt={project.alt}
-            loading="lazy"
-            className="w-full h-auto rounded-2xl object-cover transition-transform duration-500 ease-out group-hover:scale-[1.015]"
-          />
+          {mediaElement}
         </a>
       ) : (
-        <div className="overflow-hidden rounded-2xl shadow-lg border border-[#051A24]/8 bg-[#051A24]/[0.02]">
-          <img
-            src={project.image}
-            alt={project.alt}
-            loading="lazy"
-            className="w-full h-auto rounded-2xl object-cover"
-          />
-        </div>
+        <div className="group block">{mediaElement}</div>
       )}
     </article>
   );

@@ -67,7 +67,7 @@ export function PartnerSection() {
       x,
       y,
       rotation,
-      src: project.image,
+      src: project.poster,
       alt: project.title,
       createdAt: now,
     };
