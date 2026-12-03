@@ -11,9 +11,8 @@ Every project in both the Infinite Marquee and Featured Work showcase plays an a
 3. **STEMulus Kids Tech** ([Live](https://stemuluskidstech.com/) · [Source](https://github.com/ajimatimati/stemulus-web-platform)) — Global youth coding & robotics mentorship platform (revamped MotionSite)
 4. **IncogniCare** ([Showcase](https://github.com/ajimatimati/IncorgniHealth)) — Privacy-first digital telehealth PWA (revamped MotionSite)
 5. **weTag** ([Live](https://ajimatimati.github.io/wetag/) · [Source](https://github.com/ajimatimati/wetag)) — Mobility, verified housing & SPV property technology platform (revamped MotionSite)
-6. **KiPoseTou' Menuiserie** — Bespoke French architectural joinery platform with kinetic villa portal
-7. **CUBANI** — Culinary, artisanal baking & clinical nutrition institute (revamped MotionSite)
-8. **Errand Global Real Estate** — Architectural Ibadan property investment platform (revamped MotionSite)
+6. **CUBANI** — Culinary, artisanal baking & clinical nutrition institute (revamped MotionSite)
+7. **Errand Global Real Estate** — Architectural Ibadan property investment platform (revamped MotionSite)
 
 ## Quick Start
 

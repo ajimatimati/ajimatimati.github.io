@@ -31,12 +31,12 @@ const BASE_TESTIMONIALS: Testimonial[] = [
   },
   {
     id: 't3',
-    name: 'Laurent Morel',
-    role: 'Director, KiPoseTou’ Menuiserie',
+    name: 'Folake Adeyemi',
+    role: 'Creative Director, ṢỌRẸ́ Maison',
     quote:
-      'Every typographic detail, architectural gallery, and quote flow felt bespoke. Olalekan delivered an editorial web presence that immediately elevated our brand positioning.',
+      'Every typographic detail, lookbook transition, and studio consultation flow felt bespoke. Olalekan translated Yoruba Adire craftsmanship into a restrained digital maison experience.',
     avatar:
-      'https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=160',
+      'https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=160',
   },
   {
     id: 't4',

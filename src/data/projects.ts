@@ -57,13 +57,6 @@ export const MARQUEE_PROJECTS: MarqueeProject[] = [
     alt: 'weTag Nigerian corridor carpooling, verified housing, and SPV co-ownership platform',
   },
   {
-    id: 'kiposetou',
-    title: "KiPoseTou' Menuiserie",
-    video: `${base}videos/kiposetou.mp4`,
-    poster: `${base}projects/kiposetou.webp`,
-    alt: "KiPoseTou' Menuiserie kinetic expanding villa portal architectural website",
-  },
-  {
     id: 'cubani',
     title: 'CUBANI — Culinary & Baking Institute',
     video: `${base}videos/cubani.mp4`,
@@ -136,16 +129,6 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     alt: 'weTag architectural motion hero with live Naira corridor estimator and vector map',
     liveUrl: 'https://ajimatimati.github.io/wetag/',
     repoUrl: 'https://github.com/ajimatimati/wetag',
-  },
-  {
-    id: 'kiposetou',
-    name: "KiPoseTou' Menuiserie",
-    description:
-      'Bespoke French architectural joinery web platform for custom wood, PVC, and aluminium installations — opening with a kinetic expanding villa portal and Qualibat RGE project estimator.',
-    stack: ['Kinetic Motion', 'HTML5 Video', 'Architectural UI', 'SEO / JSON-LD'],
-    video: `${base}videos/kiposetou.mp4`,
-    poster: `${base}projects/kiposetou.webp`,
-    alt: "KiPoseTou' Menuiserie expanding oval villa video portal hero",
   },
   {
     id: 'cubani',
