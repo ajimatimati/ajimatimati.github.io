@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Errand Global Real Estate — Verified Ibadan Estates &amp; Property Advisory</title>
+  <meta name="description" content="Errand Global Real Estate Services LTD — Verified residential estates, executive villas, and documented land allocations across Ajibode, Bodija, Akobo, Iyaganku, Moniya, and Ring Road, Ibadan.">
+
+  <!-- Preload Active Motion Hero Photography -->
+  <link rel="preload" as="image" href="assets/hero-aras-court.jpg">
+  <link rel="preload" as="image" href="assets/hero-bodija-villas.jpg">
+  <link rel="preload" as="image" href="assets/hero-akobo-plots.jpg">
+
+  <!-- Architectural Typography (Strict 2-Font System) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Inline Architectural Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230C1722'/%3E%3Cpath d='M6 15L16 7l10 8v10H6V15z' fill='none' stroke='%23B59153' stroke-width='1.75'/%3E%3Cline x1='16' y1='7' x2='16' y2='25' stroke='%23F7F5F0' stroke-width='1.2'/%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Architectural Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Errand Global Real Estate Home">
+        <svg class="brand-emblem" width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M3 13L14 4L25 13V24H3V13Z" stroke="#F7F5F0" stroke-width="1.35"/>
+          <line x1="14" y1="4" x2="14" y2="24" stroke="#B59153" stroke-width="1.2"/>
+          <line x1="8" y1="16" x2="20" y2="16" stroke="#F7F5F0" stroke-width="1.1"/>
+        </svg>
+        <span class="brand-name">ERRAND GLOBAL</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#heritage">Heritage</a>
+        <a href="#portfolio">Estates</a>
+        <a href="#protocol">Protocol</a>
+        <a href="#advisory">Advisory</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+2349032879632" class="header-phone">+234 903 287 9632</a>
+        <a href="#advisory" class="btn-outline-sm">Book Inspection</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- SECTION 1: ACTIVE ARCHITECTURAL MOTION HERO (100vh) -->
+    <section class="hero" aria-label="Featured Ibadan Estates">
+      <div class="hero-stage" aria-hidden="true">
+        <figure class="hero-slide is-active" data-slide="0">
+          <img src="assets/hero-aras-court.jpg" alt="Ara's Court Estate residential architecture in Ajibode, Ibadan">
+        </figure>
+        <figure class="hero-slide" data-slide="1">
+          <img src="assets/hero-bodija-villas.jpg" alt="Bodija Executive Villas contemporary dusk architecture in Ibadan">
+        </figure>
+        <figure class="hero-slide" data-slide="2">
+          <img src="assets/hero-akobo-plots.jpg" alt="Akobo Signature Plots architectural estate compound in Ibadan">
+        </figure>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-layout">
+        <div class="container hero-body">
+          <div class="hero-copy">
+            <div class="hero-kicker">
+              <span class="kicker-rule" aria-hidden="true"></span>
+              <span>IBADAN, OYO STATE &middot; ESTABLISHED 2019</span>
+            </div>
+            <h1 class="hero-title">Building enduring property investments across Ibadan.</h1>
+            <p class="hero-lead">
+              Documented residential estates, executive villas, and strategic commercial allocations across Ajibode, Bodija, Akobo, and Iyaganku &mdash; delivered with transparent title verification.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#portfolio" class="btn btn-bronze">Explore Estates</a>
+              <a href="#advisory" class="btn btn-ivory-line">Book Site Inspection</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flush Bottom Architectural Estate-Spec Ledger -->
+        <div class="hero-ledger" aria-live="polite">
+          <div class="ledger-progress-track" aria-hidden="true">
+            <div class="ledger-progress-fill" id="hero-progress"></div>
+          </div>
+          <div class="container ledger-grid">
+            <div class="ledger-cell ledger-cell-estate">
+              <span class="ledger-label">Featured Estate</span>
+              <strong class="ledger-value" id="ledger-estate">01 &middot; Ara&#39;s Court, Ajibode</strong>
+            </div>
+            <div class="ledger-cell">
+              <span class="ledger-label">District</span>
+              <strong class="ledger-value" id="ledger-district">Ajibode, Ibadan</strong>
+            </div>
+            <div class="ledger-cell">
+              <span class="ledger-label">Title Verification</span>
+              <strong class="ledger-value" id="ledger-title">Certificate of Occupancy (C of O)</strong>
+            </div>
+            <div class="ledger-cell">
+              <span class="ledger-label">Starting Allocation</span>
+              <strong class="ledger-value" id="ledger-price">&#8358;800,000 &middot; 500 sqm</strong>
+            </div>
+            <div class="ledger-controls" role="tablist" aria-label="Select featured estate slide">
+              <button type="button" class="slide-index is-active" data-target="0" role="tab" aria-selected="true" aria-label="Slide 01: Ara's Court, Ajibode">01</button>
+              <button type="button" class="slide-index" data-target="1" role="tab" aria-selected="false" aria-label="Slide 02: Bodija Executive Villas">02</button>
+              <button type="button" class="slide-index" data-target="2" role="tab" aria-selected="false" aria-label="Slide 03: Akobo Signature Plots">03</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: HERITAGE & TRUST LEDGER (Warm Travertine Stone) -->
+    <section class="heritage-band" id="heritage" aria-labelledby="heritage-heading">
+      <div class="container">
+        <div class="heritage-masthead">
+          <div class="heritage-masthead-left">
+            <div class="section-kicker section-kicker-dark">
+              <span class="kicker-rule" aria-hidden="true"></span>
+              <span>HERITAGE &amp; GOVERNANCE</span>
+            </div>
+            <h2 class="section-heading section-heading-dark" id="heritage-heading">
+              Value and integrity across every surveyed boundary.
+            </h2>
+          </div>
+          <div class="heritage-masthead-right">
+            <p class="editorial-statement">
+              Headquartered in Ajibode, Errand Global Real Estate Services LTD guides local families and diaspora investors through verified land acquisition, estate development, and residential construction across Oyo State. Every allocation undergoes legal search, survey charting, and physical inspection prior to offer.
+            </p>
+            <div class="credential-strip">
+              <span>CAC Registered Entity</span>
+              <span class="strip-sep" aria-hidden="true">/</span>
+              <span>Member, REDAN</span>
+              <span class="strip-sep" aria-hidden="true">/</span>
+              <span>Principal: Olaniyi Sunday</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-ledger-grid" role="list">
+          <article class="trust-ledger-item" role="listitem">
+            <span class="ledger-index">01</span>
+            <p class="ledger-numeral">150+</p>
+            <h3 class="ledger-metric-title">Verified Allocations</h3>
+            <p class="ledger-metric-note">Residential estate plots, executive homes, and commercial sites delivered across Ibadan corridors.</p>
+          </article>
+
+          <article class="trust-ledger-item" role="listitem">
+            <span class="ledger-index">02</span>
+            <p class="ledger-numeral">500+</p>
+            <h3 class="ledger-metric-title">Property Owners</h3>
+            <p class="ledger-metric-note">Homeowners and diaspora investors holding confirmed, appreciating Oyo State real estate assets.</p>
+          </article>
+
+          <article class="trust-ledger-item" role="listitem">
+            <span class="ledger-index">03</span>
+            <p class="ledger-numeral">100%</p>
+            <h3 class="ledger-metric-title">Documented Titles</h3>
+            <p class="ledger-metric-note">Every listing backed by registered survey plans, government-approved layouts, or C of O documentation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE FILTERABLE IBADAN PROPERTY PORTFOLIO -->
+    <section class="portfolio-section" id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="portfolio-header">
+          <div>
+            <div class="section-kicker section-kicker-dark">
+              <span class="kicker-rule" aria-hidden="true"></span>
+              <span>IBADAN PORTFOLIO</span>
+            </div>
+            <h2 class="section-heading section-heading-dark" id="portfolio-heading">
+              Curated Estates &amp; Documented Plots
+            </h2>
+          </div>
+          <p class="portfolio-count" id="portfolio-count">Showing 6 of 6 verified listings</p>
+        </div>
+
+        <!-- Architectural Filter Controls -->
+        <div class="portfolio-filters" aria-label="Filter Ibadan properties">
+          <div class="filter-row">
+            <span class="filter-label">District</span>
+            <div class="filter-pills" id="district-filters" role="group" aria-label="Filter by district">
+              <button type="button" class="filter-pill is-active" data-district="all">All Districts</button>
+              <button type="button" class="filter-pill" data-district="Ajibode">Ajibode</button>
+              <button type="button" class="filter-pill" data-district="Bodija">Bodija</button>
+              <button type="button" class="filter-pill" data-district="Akobo">Akobo</button>
+              <button type="button" class="filter-pill" data-district="Iyaganku G.R.A">Iyaganku G.R.A</button>
+              <button type="button" class="filter-pill" data-district="Moniya">Moniya</button>
+              <button type="button" class="filter-pill" data-district="Ring Road">Ring Road</button>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">Asset Class</span>
+            <div class="filter-pills" id="type-filters" role="group" aria-label="Filter by property type">
+              <button type="button" class="filter-pill is-active" data-type="all">All Types</button>
+              <button type="button" class="filter-pill" data-type="Land">Estate Land</button>
+              <button type="button" class="filter-pill" data-type="Residence">Residences</button>
+              <button type="button" class="filter-pill" data-type="Commercial">Commercial</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flush Edge-to-Edge Architectural Portfolio Grid -->
+        <div class="portfolio-grid" id="portfolio-grid">
+          <!-- Populated cleanly via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ACQUISITION PROTOCOL (4-Step Horizontal Architectural Timeline) -->
+    <section class="protocol-section" id="protocol" aria-labelledby="protocol-heading">
+      <div class="container">
+        <div class="protocol-header">
+          <div class="section-kicker section-kicker-light">
+            <span class="kicker-rule" aria-hidden="true"></span>
+            <span>ACQUISITION PROTOCOL</span>
+          </div>
+          <h2 class="section-heading section-heading-light" id="protocol-heading">
+            Four disciplined stages from inquiry to title handover.
+          </h2>
+        </div>
+
+        <ol class="protocol-timeline">
+          <li class="protocol-step">
+            <div class="step-datum">
+              <span class="step-number">01</span>
+              <span class="step-node" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">Consultation</h3>
+            <p class="step-desc">
+              Define investment objective, preferred Ibadan district, plot size, and payment horizon during an office briefing in Ajibode or private diaspora call.
+            </p>
+            <span class="step-deliverable">Deliverable: Curated Estate Schedule</span>
+          </li>
+
+          <li class="protocol-step">
+            <div class="step-datum">
+              <span class="step-number">02</span>
+              <span class="step-node" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">Physical Site Inspection</h3>
+            <p class="step-desc">
+              Walk the exact boundaries, road infrastructure, and surrounding developments with our field team, or join a live timestamped video inspection remotely.
+            </p>
+            <span class="step-deliverable">Deliverable: Plot Coordinate Verification</span>
+          </li>
+
+          <li class="protocol-step">
+            <div class="step-datum">
+              <span class="step-number">03</span>
+              <span class="step-node" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">Legal Title Verification</h3>
+            <p class="step-desc">
+              Review survey plans, Oyo State layout approvals, and root-of-title records independently with your legal counsel before any formal commitment.
+            </p>
+            <span class="step-deliverable">Deliverable: Confirmed Registry Search</span>
+          </li>
+
+          <li class="protocol-step">
+            <div class="step-datum">
+              <span class="step-number">04</span>
+              <span class="step-node" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">Allocation &amp; Documentation</h3>
+            <p class="step-desc">
+              Complete outright or structured settlement, receive physical beacon demarcation on site, and collect executed Deed of Assignment, Survey Plan, and Allocation Letter.
+            </p>
+            <span class="step-deliverable">Deliverable: Executed Title Pack</span>
+          </li>
+        </ol>
+
+        <!-- Clean Typographic Service Disciplines Strip (No Icon Cards) -->
+        <div class="disciplines-bar" aria-label="Core real estate disciplines">
+          <div class="discipline-item">
+            <span class="discipline-code">A</span>
+            <div>
+              <strong>Estate Land Sales</strong>
+              <span>Dry, beaconed plots across emerging and prime Ibadan growth axes.</span>
+            </div>
+          </div>
+          <div class="discipline-item">
+            <span class="discipline-code">B</span>
+            <div>
+              <strong>Property Investment Advisory</strong>
+              <span>Portfolio structuring for appreciation corridors and diaspora holdings.</span>
+            </div>
+          </div>
+          <div class="discipline-item">
+            <span class="discipline-code">C</span>
+            <div>
+              <strong>Residential Construction</strong>
+              <span>Architectural design, structural supervision, and turnkey finishing.</span>
+            </div>
+          </div>
+          <div class="discipline-item">
+            <span class="discipline-code">D</span>
+            <div>
+              <strong>Title Documentation</strong>
+              <span>Registered surveys, Deed of Assignment, and C of O perfection.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: DIRECT ADVISORY SPLIT SECTION -->
+    <section class="advisory-section" id="advisory" aria-labelledby="advisory-heading">
+      <div class="container">
+        <div class="advisory-split">
+          <!-- Left Architectural Visual & Verified Ibadan Office Dossier -->
+          <div class="advisory-left">
+            <figure class="advisory-photo-frame">
+              <img src="assets/advisory-architecture.jpg" alt="Contemporary architectural facade in Ibadan">
+            </figure>
+            <div class="office-dossier">
+              <div class="dossier-head">
+                <span class="dossier-eyebrow">IBADAN HEAD OFFICE</span>
+                <p class="dossier-firm">Errand Global Real Estate Services LTD</p>
+              </div>
+              <dl class="dossier-list">
+                <div class="dossier-row">
+                  <dt>Address</dt>
+                  <dd>Believer&#39;s Quarters, 9 Lakoto, Ajibode, Ibadan 200116, Oyo State</dd>
+                </div>
+                <div class="dossier-row">
+                  <dt>Telephone</dt>
+                  <dd><a href="tel:+2349032879632">+234 903 287 9632</a></dd>
+                </div>
+                <div class="dossier-row">
+                  <dt>Email</dt>
+                  <dd><a href="mailto:info@errandglobal.com">info@errandglobal.com</a></dd>
+                </div>
+                <div class="dossier-row">
+                  <dt>Hours</dt>
+                  <dd>Monday &ndash; Saturday, 09:00 &ndash; 18:00 WAT</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <!-- Right Direct Advisory & Inspection Scheduling Form -->
+          <div class="advisory-right">
+            <div class="section-kicker section-kicker-dark">
+              <span class="kicker-rule" aria-hidden="true"></span>
+              <span>DIRECT ADVISORY</span>
+            </div>
+            <h2 class="section-heading section-heading-dark" id="advisory-heading">
+              Schedule a site inspection or request a title dossier.
+            </h2>
+            <p class="advisory-intro">
+              Speak directly with our Ibadan advisory desk to arrange an accompanied inspection at Ara&#39;s Court, Bodija, Akobo, or any portfolio estate.
+            </p>
+
+            <form class="advisory-form" id="advisory-form" novalidate>
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="client-name">Full Name</label>
+                  <input type="text" id="client-name" name="name" placeholder="e.g. Oluwaseun Adeyemi" required>
+                </div>
+                <div class="field">
+                  <label for="client-phone">Telephone Number</label>
+                  <input type="tel" id="client-phone" name="phone" placeholder="+234 803 000 0000" required>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="client-email">Email Address</label>
+                  <input type="email" id="client-email" name="email" placeholder="name@domain.com">
+                </div>
+                <div class="field">
+                  <label for="client-estate">Estate or District of Interest</label>
+                  <select id="client-estate" name="estate">
+                    <option value="Ara's Court Estate — Ajibode">Ara&#39;s Court Estate &mdash; Ajibode</option>
+                    <option value="Bodija Executive Villas — Bodija">Bodija Executive Villas &mdash; Bodija</option>
+                    <option value="Akobo Signature Plots (Victory Garden) — Akobo">Akobo Signature Plots &mdash; Akobo</option>
+                    <option value="Sapphire Heights Duplex — Iyaganku G.R.A">Sapphire Heights &mdash; Iyaganku G.R.A</option>
+                    <option value="Royal Palm Estate — Moniya">Royal Palm Estate &mdash; Moniya</option>
+                    <option value="Green Valley Commercial — Ring Road">Green Valley Commercial &mdash; Ring Road</option>
+                    <option value="General Advisory &amp; Documentation">General Advisory &amp; Documentation</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="client-mode">Preferred Inspection Mode</label>
+                <div class="mode-selector" role="radiogroup" aria-label="Preferred inspection mode">
+                  <label class="mode-option">
+                    <input type="radio" name="mode" value="In-Person Site Tour" checked>
+                    <span>In-Person Site Tour</span>
+                  </label>
+                  <label class="mode-option">
+                    <input type="radio" name="mode" value="Diaspora Video Tour">
+                    <span>Diaspora Video Tour</span>
+                  </label>
+                  <label class="mode-option">
+                    <input type="radio" name="mode" value="Office Consultation (Ajibode)">
+                    <span>Office Consultation</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="client-notes">Acquisition Requirements</label>
+                <textarea id="client-notes" name="notes" rows="3" placeholder="Preferred plot count, timeline, or documentation questions..."></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-bronze">Request Inspection</button>
+                <span class="form-note">Direct response within one business day.</span>
+              </div>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ARCHITECTURAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col-brand">
+          <div class="brand-mark">
+            <svg class="brand-emblem" width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <path d="M3 13L14 4L25 13V24H3V13Z" stroke="#F7F5F0" stroke-width="1.35"/>
+              <line x1="14" y1="4" x2="14" y2="24" stroke="#B59153" stroke-width="1.2"/>
+              <line x1="8" y1="16" x2="20" y2="16" stroke="#F7F5F0" stroke-width="1.1"/>
+            </svg>
+            <span class="brand-name">ERRAND GLOBAL</span>
+          </div>
+          <p class="footer-summary">
+            Errand Global Real Estate Services LTD &mdash; Verified land sales, executive estates, home construction, and title documentation in Ibadan, Nigeria.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-list">
+            <li><a href="#top">Overview</a></li>
+            <li><a href="#heritage">Heritage &amp; Ledger</a></li>
+            <li><a href="#portfolio">Ibadan Estates</a></li>
+            <li><a href="#protocol">Acquisition Protocol</a></li>
+            <li><a href="#advisory">Direct Advisory</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Active Districts</h3>
+          <ul class="footer-list">
+            <li><a href="#portfolio" data-jump-district="Ajibode">Ajibode &mdash; Ara&#39;s Court</a></li>
+            <li><a href="#portfolio" data-jump-district="Bodija">Bodija &mdash; Executive Villas</a></li>
+            <li><a href="#portfolio" data-jump-district="Akobo">Akobo &mdash; Signature Plots</a></li>
+            <li><a href="#portfolio" data-jump-district="Iyaganku G.R.A">Iyaganku G.R.A</a></li>
+            <li><a href="#portfolio" data-jump-district="Moniya">Moniya &amp; Ring Road</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Ajibode Office</h3>
+          <address class="footer-address">
+            <p>Believer&#39;s Quarters, 9 Lakoto, Ajibode, Ibadan 200116, Oyo State, Nigeria</p>
+            <p><a href="tel:+2349032879632">+234 903 287 9632</a></p>
+            <p><a href="mailto:info@errandglobal.com">info@errandglobal.com</a></p>
+            <p>Mon &ndash; Sat, 09:00 &ndash; 18:00 WAT</p>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Errand Global Real Estate Services LTD. All rights reserved.</p>
+        <p>Value and Integrity &middot; CAC Registered &middot; REDAN Member</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

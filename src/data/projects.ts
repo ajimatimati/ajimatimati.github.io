@@ -104,7 +104,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     video: `${base}videos/stemulus.mp4`,
     poster: `${base}projects/stemulus.webp`,
     alt: 'STEMulus Kids Tech revamped motion hero with integrated robotics showcase',
-    liveUrl: 'https://stemuluskidstech.com/',
+    liveUrl: 'https://ajimatimati.github.io/stemulus-kids-tech/',
     repoUrl: 'https://github.com/ajimatimati/stemulus-web-platform',
   },
   {
@@ -116,6 +116,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     video: `${base}videos/incognicare.mp4`,
     poster: `${base}projects/incognicare.webp`,
     alt: 'IncogniCare calm dark-clinical motion hero with rotating privacy enclave rings',
+    liveUrl: 'https://ajimatimati.github.io/incognicare/',
     repoUrl: 'https://github.com/ajimatimati/IncorgniHealth',
   },
   {
@@ -139,6 +140,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     video: `${base}videos/cubani.mp4`,
     poster: `${base}projects/cubani.webp`,
     alt: 'CUBANI Culinary, Baking and Nutrition Institute cinematic hero with artisan photography',
+    liveUrl: 'https://ajimatimati.github.io/cubani/',
   },
   {
     id: 'errand-global',
@@ -149,5 +151,6 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     video: `${base}videos/errand-global.mp4`,
     poster: `${base}projects/errand-global.webp`,
     alt: 'Errand Global Real Estate architectural cross-dissolve motion hero',
+    liveUrl: 'https://ajimatimati.github.io/errand-global/',
   },
 ];

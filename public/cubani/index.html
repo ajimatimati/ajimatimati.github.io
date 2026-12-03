@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CUBANI — Culinary, Baking &amp; Nutrition Institute</title>
+  <meta name="description" content="Bespoke culinary, artisanal baking, and clinical nutrition institute. Mastery forged in silence, heat, and craft." />
+  <link rel="icon" type="image/png" href="assets/logo_icon.png" />
+
+  <!-- Preload core photography for instant first-frame motion -->
+  <link rel="preload" as="image" href="assets/hero_cooking.png" />
+  <link rel="preload" as="image" href="assets/culinary_art.png" />
+  <link rel="preload" as="image" href="assets/baking_art.png" />
+  <link rel="preload" as="image" href="assets/nutrition_art.png" />
+
+  <!-- Strict 2-font system: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       SECTION 1: ACTIVE CINEMATIC GALLERY HERO (100vh @ 1440x900)
+  ========================================================== -->
+  <section id="hero" class="hero" aria-label="CUBANI Institute Exhibition Hero">
+    <!-- Atmospheric full-bleed Ken Burns backdrop -->
+    <div class="hero-backdrop" aria-hidden="true">
+      <img
+        src="assets/hero_cooking.png"
+        alt=""
+        class="hero-bg-image"
+        width="1024"
+        height="1024"
+        decoding="async"
+        fetchpriority="high"
+      />
+      <div class="hero-vignette"></div>
+      <!-- Subtle 60fps HTML5 canvas ambient warm backlit flour-dust drift -->
+      <canvas id="flour-canvas" class="hero-canvas"></canvas>
+    </div>
+
+    <!-- CUBANI signature quiet gallery hairline frame -->
+    <div class="gallery-frame">
+      <span class="corner-tick corner-tl" aria-hidden="true"></span>
+      <span class="corner-tick corner-tr" aria-hidden="true"></span>
+      <span class="corner-tick corner-bl" aria-hidden="true"></span>
+      <span class="corner-tick corner-br" aria-hidden="true"></span>
+
+      <!-- Integrated Quiet Architectural Header -->
+      <header class="site-header" id="site-header">
+        <a href="#hero" class="brand-lockup" aria-label="CUBANI Home">
+          <img src="assets/logo_icon.png" alt="CUBANI Emblem" class="brand-emblem" width="34" height="28" />
+          <span class="brand-wordmark">CUBANI</span>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-descriptor">Culinary, Baking &amp; Nutrition Institute</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="#philosophy" class="nav-link"><span class="idx">01</span> Philosophy</a>
+          <a href="#streams" class="nav-link"><span class="idx">02</span> Streams</a>
+          <a href="#standards" class="nav-link"><span class="idx">03</span> Standards</a>
+          <button type="button" class="nav-cta" data-open-drawer="culinary">Apply for Cohort</button>
+        </nav>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle Navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+
+      <!-- Mobile Navigation Overlay -->
+      <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+        <a href="#philosophy" class="mobile-nav-link"><span class="idx">01</span> Philosophy</a>
+        <a href="#streams" class="mobile-nav-link"><span class="idx">02</span> Discipline Streams</a>
+        <a href="#standards" class="mobile-nav-link"><span class="idx">03</span> Cohort Standards</a>
+        <a href="#admissions" class="mobile-nav-link"><span class="idx">04</span> Admissions Crucible</a>
+        <button type="button" class="btn-hairline mobile-apply-btn" data-open-drawer="culinary">Begin Admissions Dossier</button>
+      </div>
+
+      <!-- Hero Asymmetric Exhibition Stage -->
+      <div class="hero-stage">
+        <!-- Left Anchored Typographic Column -->
+        <div class="hero-editorial">
+          <div class="hero-copy-block">
+            <div class="eyebrow-row">
+              <span class="idx-code">00</span>
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              <span class="eyebrow-label">Institute Archive · Fall 2026 Registry</span>
+            </div>
+
+            <h1 class="hero-title">Mastery forged in silence, heat, and craft.</h1>
+
+            <p class="hero-subtitle">
+              We do not teach cooking. We refine culinary vision—inside an architectural sanctuary where chemical rigor, dough geometry, and unhurried discipline converge.
+            </p>
+
+            <div class="hero-actions">
+              <button type="button" class="btn-hairline" data-open-drawer="culinary">
+                <span>Begin Admissions Dossier</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.15" />
+                </svg>
+              </button>
+              <a href="#streams" class="link-quiet">Explore Discipline Streams</a>
+            </div>
+          </div>
+
+          <!-- Synchronized Auto-Cycling Institute Discipline Index (2.4s interval) -->
+          <div class="discipline-index" role="tablist" aria-label="Institute Discipline Index">
+            <div class="discipline-index-header">
+              <span class="micro-label">Institute Discipline Index</span>
+              <div class="discipline-controls">
+                <span class="plate-counter" id="hero-plate-counter" aria-live="polite">01 / 03</span>
+                <button
+                  type="button"
+                  class="cycle-toggle"
+                  id="hero-cycle-toggle"
+                  aria-label="Pause discipline exhibition cycle"
+                  aria-pressed="false"
+                >
+                  <span id="hero-cycle-label">Cycle Active</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="discipline-tabs">
+              <button
+                type="button"
+                class="discipline-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-hero-slide="0"
+              >
+                <span class="tab-progress-track" aria-hidden="true">
+                  <span class="tab-progress-fill" data-progress-fill="0"></span>
+                </span>
+                <span class="tab-head">
+                  <span class="idx">01</span>
+                  <span class="tab-name">Culinary Arts</span>
+                </span>
+                <span class="tab-meta">1,500 hrs · Thermal Synthesis</span>
+              </button>
+
+              <button
+                type="button"
+                class="discipline-tab"
+                role="tab"
+                aria-selected="false"
+                data-hero-slide="1"
+              >
+                <span class="tab-progress-track" aria-hidden="true">
+                  <span class="tab-progress-fill" data-progress-fill="1"></span>
+                </span>
+                <span class="tab-head">
+                  <span class="idx">02</span>
+                  <span class="tab-name">Artisanal Baking</span>
+                </span>
+                <span class="tab-meta">1,200 hrs · Dough Architecture</span>
+              </button>
+
+              <button
+                type="button"
+                class="discipline-tab"
+                role="tab"
+                aria-selected="false"
+                data-hero-slide="2"
+              >
+                <span class="tab-progress-track" aria-hidden="true">
+                  <span class="tab-progress-fill" data-progress-fill="2"></span>
+                </span>
+                <span class="tab-head">
+                  <span class="idx">03</span>
+                  <span class="tab-name">Master Nutrition</span>
+                </span>
+                <span class="tab-meta">1,000 hrs · Clinical Metabolic</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Framed Chiaroscuro Exhibition Plate -->
+        <aside class="hero-plate-column" aria-label="Featured Discipline Study">
+          <figure class="exhibition-plate">
+            <div class="plate-header">
+              <div class="plate-id">
+                <span class="idx" id="hero-plate-num">01</span>
+                <span class="plate-stream-tag" id="hero-plate-stream">Stream A · Thermal Synthesis</span>
+              </div>
+              <span class="plate-hours" id="hero-plate-hours">1,500 Hours</span>
+            </div>
+
+            <div class="plate-viewport">
+              <img
+                src="assets/culinary_art.png"
+                alt="Culinary Arts — precision tweezers plating glazed duck breast on dark slate"
+                class="plate-photo is-active"
+                data-plate-img="0"
+                width="1024"
+                height="1024"
+                decoding="async"
+              />
+              <img
+                src="assets/baking_art.png"
+                alt="Artisanal Baking — freshly baked blistered sourdough boule steaming on slate"
+                class="plate-photo"
+                data-plate-img="1"
+                width="1024"
+                height="1024"
+                decoding="async"
+              />
+              <img
+                src="assets/nutrition_art.png"
+                alt="Master Nutrition — dew-beaded microgreens, rosemary sprigs, and cold-pressed oil on volcanic stone"
+                class="plate-photo"
+                data-plate-img="2"
+                width="1024"
+                height="1024"
+                decoding="async"
+              />
+              <div class="plate-vignette" aria-hidden="true"></div>
+            </div>
+
+            <figcaption class="plate-caption">
+              <div class="plate-caption-stack">
+                <div class="plate-caption-slide is-active" data-caption-slide="0">
+                  <div class="plate-caption-top">
+                    <h2 class="plate-title">Culinary Arts</h2>
+                    <span class="plate-cert">Master Chef Diploma</span>
+                  </div>
+                  <p class="plate-desc">
+                    Thermal kinetics, sub-millimeter forged steel geometry, and architectural plating composition.
+                  </p>
+                </div>
+                <div class="plate-caption-slide" data-caption-slide="1">
+                  <div class="plate-caption-top">
+                    <h2 class="plate-title">Artisanal Baking</h2>
+                    <span class="plate-cert">Master Baker Diploma</span>
+                  </div>
+                  <p class="plate-desc">
+                    Viscoelastic gluten calibration, micro-lamination geometry, wild fermentation, and structural patisserie.
+                  </p>
+                </div>
+                <div class="plate-caption-slide" data-caption-slide="2">
+                  <div class="plate-caption-top">
+                    <h2 class="plate-title">Master Nutrition</h2>
+                    <span class="plate-cert">Master Nutritionist</span>
+                  </div>
+                  <p class="plate-desc">
+                    Molecular bioavailability mapping, lacto-fermentation bio-preservation, and restorative flavor synthesis.
+                  </p>
+                </div>
+              </div>
+            </figcaption>
+          </figure>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- =========================================================
+         SECTION 2: PHILOSOPHY FULL-BLEED DIPTYCH
+    ========================================================== -->
+    <section id="philosophy" class="philosophy-section" aria-labelledby="philosophy-heading">
+      <div class="diptych-grid">
+        <!-- Left Full-Bleed Architectural Plate -->
+        <div class="diptych-media">
+          <div class="diptych-image-wrap">
+            <img
+              src="assets/canvas_of_silence.png"
+              alt="Forged carbon steel blade resting in stillness on chilled dark marble"
+              class="diptych-photo"
+              id="parallax-silence"
+              width="1024"
+              height="1024"
+              loading="lazy"
+            />
+          </div>
+          <div class="diptych-media-caption">
+            <span class="idx">PLATE IV</span>
+            <span class="caption-sep" aria-hidden="true"></span>
+            <span>Forged Carbon Steel on Chilled Marble · Stillness Before Heat</span>
+          </div>
+        </div>
+
+        <!-- Right Sculptural Editorial Manifesto -->
+        <div class="diptych-manifesto reveal">
+          <div class="eyebrow-row">
+            <span class="idx-code">01</span>
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span class="eyebrow-label">The CUBANI Creed</span>
+          </div>
+
+          <h2 id="philosophy-heading" class="section-heading">The Canvas of Silence.</h2>
+
+          <p class="manifesto-lead">
+            Every masterpiece begins in absolute stillness. A chilled marble counter. A forged carbon steel blade. Before the flame is lit, discipline is established.
+          </p>
+
+          <!-- Vertical Ruled Architectural Tenets (NOT cards) -->
+          <ol class="creed-list">
+            <li class="creed-row">
+              <span class="creed-roman">I</span>
+              <div class="creed-body">
+                <h3 class="creed-title">The Foundation — Learn</h3>
+                <p class="creed-text">
+                  Excellence is forged through unyielding constraint. We discard the superfluous to decode the physical and chemical metamorphosis of heat, acid, and fat.
+                </p>
+              </div>
+            </li>
+            <li class="creed-row">
+              <span class="creed-roman">II</span>
+              <div class="creed-body">
+                <h3 class="creed-title">The Crucible — Practice</h3>
+                <p class="creed-text">
+                  The thermal furnace is our lecture hall. Through deliberate retrials, students forge muscle memory and mechanical knife accuracy under direct heat.
+                </p>
+              </div>
+            </li>
+            <li class="creed-row">
+              <span class="creed-roman">III</span>
+              <div class="creed-body">
+                <h3 class="creed-title">The Horizon — Master</h3>
+                <p class="creed-text">
+                  A plate is an architectural blueprint. We teach flavor as three-dimensional composition—transmuting personal narrative into sensory sculpture.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <blockquote class="founder-quote">
+            <p>
+              “We do not cook merely to nourish the physical form. We plate to suspend time, evoke memory, and claim quiet dominion over the raw elements.”
+            </p>
+            <footer>Master Chef Founder · CUBANI Institute</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: THE THREE STREAMS INTERACTIVE ATELIER
+    ========================================================== -->
+    <section id="streams" class="atelier-section" aria-labelledby="streams-heading">
+      <div class="atelier-container">
+        <div class="atelier-header reveal">
+          <div>
+            <div class="eyebrow-row">
+              <span class="idx-code">02</span>
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              <span class="eyebrow-label">Programs of Study</span>
+            </div>
+            <h2 id="streams-heading" class="section-heading">The Three Streams Atelier.</h2>
+          </div>
+          <p class="atelier-header-note">
+            Select a discipline index to inspect its full-height studio study, laboratory syllabus hours, core technical modules, and diploma outcome.
+          </p>
+        </div>
+
+        <div class="atelier-layout">
+          <!-- Left: Interactive Vertical Discipline Index -->
+          <div class="atelier-index" role="tablist" aria-label="Discipline Streams Atelier">
+            <button
+              type="button"
+              class="atelier-item is-active"
+              role="tab"
+              aria-selected="true"
+              data-atelier-stream="culinary"
+            >
+              <div class="atelier-item-top">
+                <span class="idx">01</span>
+                <span class="atelier-stream-code">Stream A · 1,500 Hours</span>
+              </div>
+              <h3 class="atelier-item-title">Culinary Arts</h3>
+              <p class="atelier-item-brief">
+                Savory craft treated as chemical synthesis—thermal kinetics, classical reductions, and spatial plating geometry.
+              </p>
+              <span class="atelier-item-cue">Inspect Studio Syllabus</span>
+            </button>
+
+            <button
+              type="button"
+              class="atelier-item"
+              role="tab"
+              aria-selected="false"
+              data-atelier-stream="baking"
+            >
+              <div class="atelier-item-top">
+                <span class="idx">02</span>
+                <span class="atelier-stream-code">Stream B · 1,200 Hours</span>
+              </div>
+              <h3 class="atelier-item-title">Artisanal Baking</h3>
+              <p class="atelier-item-brief">
+                High-precision dough architecture—hydration math, micro-lamination, wild sourdough chemistry, and vertical patisserie.
+              </p>
+              <span class="atelier-item-cue">Inspect Studio Syllabus</span>
+            </button>
+
+            <button
+              type="button"
+              class="atelier-item"
+              role="tab"
+              aria-selected="false"
+              data-atelier-stream="nutrition"
+            >
+              <div class="atelier-item-top">
+                <span class="idx">03</span>
+                <span class="atelier-stream-code">Stream C · 1,000 Hours</span>
+              </div>
+              <h3 class="atelier-item-title">Master Nutrition</h3>
+              <p class="atelier-item-brief">
+                Clinical biochemistry as gastronomy—enzymatic curing, bio-preservation, metabolic pathway design, and clean flavor synthesis.
+              </p>
+              <span class="atelier-item-cue">Inspect Studio Syllabus</span>
+            </button>
+          </div>
+
+          <!-- Right: Full-Height High-Res Atelier Stage & Syllabus Dossier -->
+          <div class="atelier-stage" id="atelier-stage" aria-live="polite">
+            <div class="atelier-visual-frame">
+              <img
+                src="assets/culinary_art.png"
+                alt="Culinary Arts studio study"
+                class="atelier-photo is-active"
+                data-atelier-img="culinary"
+                width="1024"
+                height="1024"
+                loading="lazy"
+              />
+              <img
+                src="assets/baking_art.png"
+                alt="Artisanal Baking studio study"
+                class="atelier-photo"
+                data-atelier-img="baking"
+                width="1024"
+                height="1024"
+                loading="lazy"
+              />
+              <img
+                src="assets/nutrition_art.png"
+                alt="Master Nutrition studio study"
+                class="atelier-photo"
+                data-atelier-img="nutrition"
+                width="1024"
+                height="1024"
+                loading="lazy"
+              />
+              <div class="atelier-photo-overlay" aria-hidden="true"></div>
+              <div class="atelier-photo-tag">
+                <span class="idx" id="atelier-tag-code">STREAM A</span>
+                <span id="atelier-tag-sub">Precision, Knife, Fire</span>
+              </div>
+            </div>
+
+            <div class="atelier-details">
+              <div class="atelier-specs-bar">
+                <div class="spec-cell">
+                  <span class="spec-label">Studio Hours</span>
+                  <span class="spec-value" id="atelier-hours">1,500 Hours</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-label">Certification</span>
+                  <span class="spec-value" id="atelier-cert">Master Chef</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-label" id="atelier-metric-label">Thermal Envelope</span>
+                  <span class="spec-value" id="atelier-metric-value">Up to 400°C</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-label">Intensity</span>
+                  <span class="spec-value" id="atelier-intensity">High Intensity</span>
+                </div>
+              </div>
+
+              <div class="atelier-syllabus">
+                <div class="syllabus-heading-row">
+                  <span class="micro-label">Core Curriculum Modules</span>
+                  <span class="syllabus-subtitle" id="atelier-subtitle">Precision, Knife, Fire</span>
+                </div>
+
+                <ol class="syllabus-modules" id="atelier-modules">
+                  <li class="syllabus-row">
+                    <span class="idx">01</span>
+                    <div>
+                      <h4>Knife Mechanics &amp; Geometry</h4>
+                      <p>Calibrating wrist mechanics to execute julienne, brunoise, and tourné profiles within sub-millimeter tolerances.</p>
+                    </div>
+                  </li>
+                  <li class="syllabus-row">
+                    <span class="idx">02</span>
+                    <div>
+                      <h4>Thermal Protein Architecture</h4>
+                      <p>Controlling molecular collagen denaturation, Maillard reactions, and lipid-water balance under direct flame.</p>
+                    </div>
+                  </li>
+                  <li class="syllabus-row">
+                    <span class="idx">03</span>
+                    <div>
+                      <h4>Bespoke Plating Configurations</h4>
+                      <p>Designing visual compositions leveraging negative space, architectural symmetry, and chromatic tension.</p>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+
+              <div class="atelier-outcome-bar">
+                <div class="outcome-copy">
+                  <span class="micro-label">Studio Outcome</span>
+                  <p id="atelier-outcome">
+                    Graduates command executive-caliber savory production, thermal control, and original tasting-menu composition.
+                  </p>
+                </div>
+                <button type="button" class="btn-hairline" id="atelier-apply-btn" data-open-drawer="culinary">
+                  <span id="atelier-apply-label">Apply for Culinary Arts</span>
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.15" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: COHORT STANDARDS & ADMISSIONS LEDGER (WARM LIMESTONE)
+    ========================================================== -->
+    <section id="standards" class="ledger-section" aria-labelledby="standards-heading">
+      <div class="ledger-container">
+        <div class="ledger-header reveal">
+          <div class="ledger-header-left">
+            <div class="eyebrow-row eyebrow-limestone">
+              <span class="idx-code-dark">03</span>
+              <span class="eyebrow-rule-dark" aria-hidden="true"></span>
+              <span class="eyebrow-label-dark">Cohort Standards &amp; Admissions Ledger</span>
+            </div>
+            <h2 id="standards-heading" class="ledger-heading">Rigid Geometry. Fluid Artistry.</h2>
+          </div>
+
+          <div class="ledger-header-right">
+            <img
+              src="assets/logo_full.png"
+              alt="CUBANI Culinary, Baking & Nutrition Institute Crest"
+              class="ledger-crest"
+              width="210"
+              height="140"
+              loading="lazy"
+            />
+            <p class="ledger-intro">
+              CUBANI does not train hobbyists. Admissions are structured by bench capacity, ensuring unhurried critique, calibrated studio standards, and permanent credential integrity.
+            </p>
+          </div>
+        </div>
+
+        <!-- Ruled Typographic Ledger (zero cards) -->
+        <div class="ledger-table" role="list">
+          <div class="ledger-row ledger-row-head" aria-hidden="true">
+            <span>Index &amp; Standard</span>
+            <span>Institute Protocol</span>
+            <span>Benchmark</span>
+          </div>
+
+          <div class="ledger-row reveal" role="listitem">
+            <div class="ledger-col-title">
+              <span class="idx-dark">01</span>
+              <h3>Cohort Seat Allocation</h3>
+            </div>
+            <p class="ledger-col-desc">
+              Each discipline atelier admits a fixed bench cohort so every knife cut, sourdough hydration curve, and metabolic dossier receives direct senior faculty review.
+            </p>
+            <div class="ledger-col-metric">12 Candidates / Stream</div>
+          </div>
+
+          <div class="ledger-row reveal" role="listitem">
+            <div class="ledger-col-title">
+              <span class="idx-dark">02</span>
+              <h3>Digital &amp; Bench Cadence</h3>
+            </div>
+            <p class="ledger-col-desc">
+              Slow-motion high-frame culinary cinematography paired with live mentor critiques, precision kitchen bench logs, and weekly technical calibration audits.
+            </p>
+            <div class="ledger-col-metric">1,000 – 1,500 Hours</div>
+          </div>
+
+          <div class="ledger-row reveal" role="listitem">
+            <div class="ledger-col-title">
+              <span class="idx-dark">03</span>
+              <h3>Juried Practical Defense</h3>
+            </div>
+            <p class="ledger-col-desc">
+              Candidacy culminates in three formal studio juries: classical geometric execution, sensory-chemical breakdown, and an authored signature tasting plate.
+            </p>
+            <div class="ledger-col-metric">Three Formal Juries</div>
+          </div>
+
+          <div class="ledger-row reveal" role="listitem">
+            <div class="ledger-col-title">
+              <span class="idx-dark">04</span>
+              <h3>Admissions Selection</h3>
+            </div>
+            <p class="ledger-col-desc">
+              Review begins with a written Statement of Craft followed by a private 20-minute faculty conversation assessing readiness, workspace setup, and discipline goals.
+            </p>
+            <div class="ledger-col-metric">Fall 2026 · Spring 2027</div>
+          </div>
+
+          <div class="ledger-row reveal" role="listitem">
+            <div class="ledger-col-title">
+              <span class="idx-dark">05</span>
+              <h3>Youth Initiatives</h3>
+            </div>
+            <p class="ledger-col-desc">
+              CUBANI Online Academy (ages 11–16, weekly live mentorship with curated ingredient packs delivered home) and the annual Kids Summer Cookoff championship.
+            </p>
+            <div class="ledger-col-metric">Fall &amp; Summer Open</div>
+          </div>
+
+          <div class="ledger-row reveal" role="listitem">
+            <div class="ledger-col-title">
+              <span class="idx-dark">06</span>
+              <h3>Conferred Credential</h3>
+            </div>
+            <p class="ledger-col-desc">
+              Numbered CUBANI Institute Diploma—Master Chef, Master Baker, or Master Nutritionist—inscribed in the permanent institute graduate archive.
+            </p>
+            <div class="ledger-col-metric">Verified Registry Seal</div>
+          </div>
+        </div>
+
+        <div class="ledger-footer-strip reveal">
+          <div class="ledger-deadline">
+            <span class="idx-dark">INTAKE WINDOW</span>
+            <span>Fall 2026 Dossier Registry closes September 15, 2026</span>
+          </div>
+          <button type="button" class="btn-limestone" data-open-drawer="culinary">
+            <span>Open Admissions Dossier</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.15" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: ADMISSIONS CRUCIBLE INTERACTIVE APPLICATION
+    ========================================================== -->
+    <section id="admissions" class="admissions-section" aria-labelledby="admissions-heading">
+      <div class="admissions-container">
+        <div class="admissions-grid">
+          <!-- Left Editorial Column -->
+          <div class="admissions-intro reveal">
+            <div class="eyebrow-row">
+              <span class="idx-code">04</span>
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              <span class="eyebrow-label">Admissions Registry</span>
+            </div>
+
+            <h2 id="admissions-heading" class="section-heading">The Admissions Crucible.</h2>
+
+            <p class="admissions-copy">
+              Registry is reserved for practitioners committed to exact geometry, chemical literacy, and elevated culinary artistry. Complete the three-stage dossier below or launch the quick-apply drawer at any point.
+            </p>
+
+            <ol class="registry-stages">
+              <li>
+                <span class="idx">01</span>
+                <div>
+                  <strong>Sign the Register</strong>
+                  <span>Submit candidate identity, preferred stream, and cohort window.</span>
+                </div>
+              </li>
+              <li>
+                <span class="idx">02</span>
+                <div>
+                  <strong>Faculty Dialogue</strong>
+                  <span>Twenty-minute private review of your craft objectives and bench setup.</span>
+                </div>
+              </li>
+              <li>
+                <span class="idx">03</span>
+                <div>
+                  <strong>Atelier Confirmation</strong>
+                  <span>Receive seat allocation, equipment calibration sheet, and syllabus dossier.</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Right Interactive 3-Step Admissions Dossier -->
+          <div class="dossier-panel reveal" id="inline-dossier">
+            <div class="dossier-topbar">
+              <div class="dossier-steps-indicator" aria-label="Application Progress">
+                <button type="button" class="step-pill is-active" data-step-jump="1">
+                  <span class="idx">01</span> Identity
+                </button>
+                <button type="button" class="step-pill" data-step-jump="2">
+                  <span class="idx">02</span> Discipline
+                </button>
+                <button type="button" class="step-pill" data-step-jump="3">
+                  <span class="idx">03</span> Statement
+                </button>
+              </div>
+              <span class="dossier-step-count" id="dossier-step-count">Step 01 / 03</span>
+            </div>
+
+            <div class="dossier-progress-track" aria-hidden="true">
+              <div class="dossier-progress-fill" id="dossier-progress-fill"></div>
+            </div>
+
+            <form id="admissions-form" class="dossier-form" novalidate>
+              <!-- Step 1 -->
+              <fieldset class="dossier-step is-active" data-step="1">
+                <legend class="step-legend">Candidate Identity</legend>
+
+                <div class="field-group">
+                  <label for="candidate-name">Full Name</label>
+                  <input
+                    id="candidate-name"
+                    name="fullName"
+                    type="text"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="field-row">
+                  <div class="field-group">
+                    <label for="candidate-email">Email Address</label>
+                    <input
+                      id="candidate-email"
+                      name="email"
+                      type="email"
+                      placeholder="name@domain.com"
+                      autocomplete="email"
+                      required
+                    />
+                  </div>
+                  <div class="field-group">
+                    <label for="candidate-city">City &amp; Timezone</label>
+                    <input
+                      id="candidate-city"
+                      name="city"
+                      type="text"
+                      placeholder="e.g. London · GMT"
+                      autocomplete="address-level2"
+                    />
+                  </div>
+                </div>
+              </fieldset>
+
+              <!-- Step 2 -->
+              <fieldset class="dossier-step" data-step="2">
+                <legend class="step-legend">Discipline Stream &amp; Intake</legend>
+
+                <div class="field-group">
+                  <label>Primary Discipline Stream</label>
+                  <div class="radio-grid">
+                    <label class="stream-choice">
+                      <input type="radio" name="stream" value="Culinary Arts" checked />
+                      <span class="choice-card">
+                        <span class="idx">01</span>
+                        <strong>Culinary Arts</strong>
+                        <small>1,500 Hours · Master Chef</small>
+                      </span>
+                    </label>
+                    <label class="stream-choice">
+                      <input type="radio" name="stream" value="Artisanal Baking" />
+                      <span class="choice-card">
+                        <span class="idx">02</span>
+                        <strong>Artisanal Baking</strong>
+                        <small>1,200 Hours · Master Baker</small>
+                      </span>
+                    </label>
+                    <label class="stream-choice">
+                      <input type="radio" name="stream" value="Master Nutrition" />
+                      <span class="choice-card">
+                        <span class="idx">03</span>
+                        <strong>Master Nutrition</strong>
+                        <small>1,000 Hours · Clinical</small>
+                      </span>
+                    </label>
+                    <label class="stream-choice">
+                      <input type="radio" name="stream" value="Youth Online Academy" />
+                      <span class="choice-card">
+                        <span class="idx">04</span>
+                        <strong>Youth Academy</strong>
+                        <small>Ages 11–16 · Live Mentorship</small>
+                      </span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="field-row">
+                  <div class="field-group">
+                    <label for="candidate-cohort">Target Cohort</label>
+                    <select id="candidate-cohort" name="cohort">
+                      <option value="Fall 2026 (Oct)">Fall 2026 Intake (October)</option>
+                      <option value="Winter 2027 (Jan)">Winter 2027 Intake (January)</option>
+                      <option value="Spring 2027 (Apr)">Spring 2027 Intake (April)</option>
+                    </select>
+                  </div>
+                  <div class="field-group">
+                    <label for="candidate-level">Current Practice</label>
+                    <select id="candidate-level" name="level">
+                      <option value="Dedicated Entrant">Dedicated Entrant</option>
+                      <option value="Working Kitchen / Bakery Professional">Working Kitchen / Bakery Professional</option>
+                      <option value="Chef / Culinary R&D">Executive Chef / Culinary R&amp;D</option>
+                      <option value="Nutrition & Clinical Practitioner">Nutrition &amp; Clinical Practitioner</option>
+                    </select>
+                  </div>
+                </div>
+              </fieldset>
+
+              <!-- Step 3 -->
+              <fieldset class="dossier-step" data-step="3">
+                <legend class="step-legend">Statement of Craft</legend>
+
+                <div class="field-group">
+                  <label for="candidate-statement">Why do you seek formal training at CUBANI?</label>
+                  <textarea
+                    id="candidate-statement"
+                    name="statement"
+                    rows="4"
+                    placeholder="Describe the discipline you wish to master, your bench experience, and what you aim to create."
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="review-strip" id="dossier-review-strip">
+                  <div>
+                    <span class="micro-label">Applicant</span>
+                    <span id="review-name">—</span>
+                  </div>
+                  <div>
+                    <span class="micro-label">Selected Stream</span>
+                    <span id="review-stream">Culinary Arts</span>
+                  </div>
+                  <div>
+                    <span class="micro-label">Intake</span>
+                    <span id="review-cohort">Fall 2026 (Oct)</span>
+                  </div>
+                </div>
+              </fieldset>
+
+              <p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+
+              <div class="dossier-actions">
+                <button type="button" class="btn-ghost" id="btn-prev-step" hidden>Previous</button>
+                <button type="button" class="btn-hairline" id="btn-next-step">
+                  <span>Continue</span>
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.15" />
+                  </svg>
+                </button>
+                <button type="submit" class="btn-hairline" id="btn-submit-dossier" hidden>
+                  <span>Submit Registry Dossier</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Archival Confirmation State -->
+            <div class="dossier-confirmed" id="dossier-confirmed" hidden>
+              <div class="eyebrow-row">
+                <span class="idx-code">SEALED</span>
+                <span class="eyebrow-rule" aria-hidden="true"></span>
+                <span class="eyebrow-label">Dossier Inscribed in Registry</span>
+              </div>
+              <h3 class="confirmed-title">Your candidacy has been recorded.</h3>
+              <p class="confirmed-text" id="confirmed-summary">
+                The Admissions Committee will respond within 48 hours to schedule your faculty dialogue.
+              </p>
+              <div class="confirmed-ledger">
+                <div>
+                  <span class="micro-label">Reference Code</span>
+                  <span id="confirmed-code">CBN-2026-0418</span>
+                </div>
+                <div>
+                  <span class="micro-label">Stream</span>
+                  <span id="confirmed-stream">Culinary Arts</span>
+                </div>
+                <div>
+                  <span class="micro-label">Cohort</span>
+                  <span id="confirmed-cohort">Fall 2026 (Oct)</span>
+                </div>
+              </div>
+              <button type="button" class="btn-ghost" id="btn-reset-dossier">Start Another Dossier</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       MINIMAL ARCHITECTURAL FOOTER WITH logo_icon.png
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="assets/logo_icon.png" alt="CUBANI Emblem" class="footer-logo" width="42" height="34" />
+        <div>
+          <div class="footer-wordmark">CUBANI</div>
+          <p class="footer-tagline">Culinary, Baking &amp; Nutrition Institute · Learn. Create. Nourish.</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#streams">Discipline Streams</a>
+        <a href="#standards">Cohort Standards</a>
+        <a href="#admissions">Admissions</a>
+      </nav>
+
+      <div class="footer-meta">
+        <button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="false">
+          Motion: Active
+        </button>
+        <span class="footer-copy">© 2026 CUBANI Institute</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       SLIDE-OVER ADMISSIONS DRAWER (Accessible from any CTA)
+  ========================================================== -->
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside
+    class="admissions-drawer"
+    id="admissions-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-title"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <div>
+        <span class="idx">DIRECT REGISTRY</span>
+        <h2 id="drawer-title" class="drawer-title">Admissions Dossier</h2>
+      </div>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close Admissions Drawer">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M3 3L15 15M15 3L3 15" stroke="currentColor" stroke-width="1.2" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <p class="drawer-lead">
+        Reserve an admissions faculty dialogue for the upcoming cohort. Seats are limited to twelve candidates per discipline atelier.
+      </p>
+
+      <form id="drawer-form" class="drawer-form" novalidate>
+        <div class="field-group">
+          <label for="drawer-name">Full Name</label>
+          <input id="drawer-name" name="fullName" type="text" placeholder="Enter your full name" required />
+        </div>
+        <div class="field-group">
+          <label for="drawer-email">Email Address</label>
+          <input id="drawer-email" name="email" type="email" placeholder="name@domain.com" required />
+        </div>
+        <div class="field-group">
+          <label for="drawer-stream">Discipline Stream</label>
+          <select id="drawer-stream" name="stream">
+            <option value="Culinary Arts">01 · Culinary Arts (1,500 Hours)</option>
+            <option value="Artisanal Baking">02 · Artisanal Baking (1,200 Hours)</option>
+            <option value="Master Nutrition">03 · Master Nutrition (1,000 Hours)</option>
+            <option value="Youth Online Academy">04 · CUBANI Online Academy (Ages 11–16)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="drawer-cohort">Preferred Intake</label>
+          <select id="drawer-cohort" name="cohort">
+            <option value="Fall 2026 (Oct)">Fall 2026 Intake (October)</option>
+            <option value="Winter 2027 (Jan)">Winter 2027 Intake (January)</option>
+            <option value="Spring 2027 (Apr)">Spring 2027 Intake (April)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="drawer-note">Brief Statement of Craft</label>
+          <textarea
+            id="drawer-note"
+            name="note"
+            rows="3"
+            placeholder="Share your craft focus and training objectives."
+            required
+          ></textarea>
+        </div>
+
+        <p class="form-error" id="drawer-error" role="alert" aria-live="polite"></p>
+
+        <button type="submit" class="btn-hairline drawer-submit">
+          <span>Inscribe in Admissions Registry</span>
+        </button>
+      </form>
+
+      <div class="drawer-success" id="drawer-success" hidden>
+        <span class="idx">CONFIRMED</span>
+        <h3>Dossier Received.</h3>
+        <p id="drawer-success-copy">Your admissions dossier has been logged with the CUBANI Faculty Office.</p>
+        <div class="drawer-ref">
+          <span class="micro-label">Registry Reference</span>
+          <span id="drawer-ref-code">CBN-2026-0912</span>
+        </div>
+        <button type="button" class="btn-ghost" id="drawer-done-btn">Return to Exhibition</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

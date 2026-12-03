@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STEMulus Kids Tech — Live 1-on-1 Coding Mentorship for Ages 5–17</title>
+  <meta name="description" content="Private 1-on-1 online coding, robotics, web engineering, and AI mentorship for students ages 5–17 across three continents. Rated 4.9/5 by parents. Book a free 45-minute discovery session.">
+  <meta name="theme-color" content="#FAF9F6">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =========================================================
+       SECTION 1: ACTIVE MOTION SPLIT HERO (100vh @ 1440x900)
+       ========================================================= -->
+  <header class="hero" id="top">
+    <div class="hero-left">
+      <!-- Integrated Flat Top Navigation -->
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#top" class="brand-lockup" aria-label="STEMulus Kids Tech home">
+          <img src="assets/favicon.png" alt="STEMulus mark" class="brand-mark" width="28" height="28">
+          <span class="brand-name">STEMulus</span>
+        </a>
+        <div class="nav-links">
+          <a href="#manifesto" class="nav-link">Method</a>
+          <a href="#programs" class="nav-link">Programs</a>
+          <a href="#outcomes" class="nav-link">Outcomes</a>
+          <a href="#book" class="nav-link nav-link--action">Free Session</a>
+        </div>
+      </nav>
+
+      <!-- Hero Editorial Body -->
+      <div class="hero-copy-stage">
+        <p class="hero-kicker reveal-mount" style="--mount-delay: 0.04s">
+          Live 1-on-1 Coding Mentorship · Ages 5–17
+        </p>
+
+        <h1 class="hero-headline" aria-label="Coding mentorship that turns screen time into build time.">
+          <span class="line-mask"><span class="line-inner" style="--line-delay: 0.10s">Coding mentorship</span></span>
+          <span class="line-mask"><span class="line-inner" style="--line-delay: 0.22s">that turns screen time</span></span>
+          <span class="line-mask"><span class="line-inner" style="--line-delay: 0.34s">into build time.</span></span>
+        </h1>
+
+        <p class="hero-lead reveal-mount" style="--mount-delay: 0.44s">
+          Private 1-on-1 online sessions pairing young learners ages 5–17 with vetted builders across three continents. Every student ships original games, apps, robots, and AI systems—rated 4.9/5 by parents.
+        </p>
+
+        <div class="hero-actions reveal-mount" style="--mount-delay: 0.54s">
+          <a href="#book" class="btn btn-primary">Book Free Discovery Session</a>
+          <a href="#programs" class="btn btn-secondary">Explore Programs</a>
+        </div>
+      </div>
+
+      <!-- Flush Architectural Datum Row (aligned horizontally with right caption bar) -->
+      <div class="hero-datum-row reveal-mount" style="--mount-delay: 0.62s" aria-label="Key academy facts">
+        <div class="datum-cell">
+          <span class="datum-value">Ages 5–17</span>
+          <span class="datum-label">Structured 1-on-1 tracks</span>
+        </div>
+        <div class="datum-cell">
+          <span class="datum-value">4.9 / 5</span>
+          <span class="datum-label">Average parent rating</span>
+        </div>
+        <div class="datum-cell">
+          <span class="datum-value">3 Continents</span>
+          <span class="datum-label">Live global mentors</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Flush Architectural Video Viewport + Cycling Caption Bar -->
+    <div class="hero-right" aria-label="Live studio robotics showcase">
+      <div class="studio-topbar">
+        <div class="studio-status">
+          <span class="active-square" aria-hidden="true"></span>
+          <span class="studio-status-label">Studio Hardware &amp; Systems Reel</span>
+        </div>
+        <span class="studio-meta">Est. 2023 · Private 1-on-1</span>
+      </div>
+
+      <div class="hero-media-frame" id="hero-media-frame">
+        <!-- Fallback animated still layer (visible immediately while video decodes or if video is unavailable) -->
+        <img
+          src="assets/arduino_robotics_lab.webp"
+          alt="Hands-on Arduino robotics breadboard and robotic arm lab"
+          class="hero-fallback-img"
+          width="1024"
+          height="1024"
+        >
+        <!-- Primary active looping studio robotics film -->
+        <video
+          id="hero-video"
+          class="hero-video"
+          src="assets/Robot_scrub.mp4"
+          poster="assets/poster-robot-scrub.webp"
+          autoplay
+          loop
+          muted
+          playsinline
+          preload="auto"
+          aria-label="Exploded 3D hardware and robotics engineering assembly animation"
+        ></video>
+      </div>
+
+      <!-- Flush Bottom Architectural Caption Bar (Auto-cycles every 2.2s with progress rule) -->
+      <div class="hero-caption-bar" id="hero-caption-bar" aria-live="polite">
+        <div class="caption-progress-track" aria-hidden="true">
+          <div class="caption-progress-fill" id="caption-progress-fill"></div>
+        </div>
+
+        <div class="caption-bar-inner">
+          <div class="caption-header-row">
+            <div class="caption-selectors" role="tablist" aria-label="Featured curriculum tracks">
+              <button type="button" class="caption-index-btn is-active" role="tab" aria-selected="true" data-slide="0">01</button>
+              <button type="button" class="caption-index-btn" role="tab" aria-selected="false" data-slide="1">02</button>
+              <button type="button" class="caption-index-btn" role="tab" aria-selected="false" data-slide="2">03</button>
+            </div>
+            <span class="caption-step-counter" id="caption-step-counter">Track 01 of 03</span>
+          </div>
+
+          <div class="caption-stage">
+            <p class="caption-title is-visible" id="caption-title">01 · Scratch &amp; Creative Logic (Ages 5–8)</p>
+            <p class="caption-detail is-visible" id="caption-detail">Story-driven games, animation loops, and visual problem solving.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         SECTION 2: FULL-WIDTH EDITORIAL MANIFESTO BAND (DEEP NAVY)
+         ========================================================= -->
+    <section class="manifesto-band" id="manifesto" aria-labelledby="manifesto-heading">
+      <div class="manifesto-grid">
+        <div class="manifesto-statement" data-reveal>
+          <p class="section-index section-index--light">01 · Philosophy</p>
+          <h2 id="manifesto-heading" class="manifesto-heading">
+            We don’t teach kids about technology. We teach them to think in it.
+          </h2>
+        </div>
+
+        <div class="manifesto-columns" data-reveal>
+          <div class="manifesto-block">
+            <h3 class="manifesto-subhead">Paper first. Code second.</h3>
+            <p class="manifesto-copy">
+              Every lesson begins with thinking before typing—mapping what a game, circuit, or app should do and who will use it. Only once a student owns the logic do we open the editor.
+            </p>
+          </div>
+          <div class="manifesto-block">
+            <h3 class="manifesto-subhead">Zero crowded classrooms.</h3>
+            <p class="manifesto-copy">
+              Founded by STEMulus Innovations LTD in 2023, every class is a dedicated 60-minute 1-on-1 mentorship session adapted in real time to your child’s curiosity, pace, and local time zone.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flush Horizontal Live Scrolling Discipline Ticker -->
+      <div class="discipline-ticker" aria-label="STEMulus curriculum disciplines">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <span class="ticker-item">Scratch Game Design</span>
+            <span class="ticker-sep" aria-hidden="true">/</span>
+            <span class="ticker-item">Python Engineering</span>
+            <span class="ticker-sep" aria-hidden="true">/</span>
+            <span class="ticker-item">Arduino Robotics</span>
+            <span class="ticker-sep" aria-hidden="true">/</span>
+            <span class="ticker-item">Web Development</span>
+            <span class="ticker-sep" aria-hidden="true">/</span>
+            <span class="ticker-item">Applied AI &amp; Machine Learning</span>
+            <span class="ticker-sep" aria-hidden="true">/</span>
+            <span class="ticker-item">Creative Coding</span>
+            <span class="ticker-sep" aria-hidden="true">/</span>
+            <span class="ticker-item">Full-Stack Systems</span>
+            <span class="ticker-sep" aria-hidden="true">/</span>
+            <span class="ticker-item">Junior Robotics</span>
+            <span class="ticker-sep" aria-hidden="true">/</span>
+            <span class="ticker-item">Digital Art &amp; Logic</span>
+            <span class="ticker-sep" aria-hidden="true">/</span>
+          </div>
+          <div class="ticker-group" aria-hidden="true">
+            <span class="ticker-item">Scratch Game Design</span>
+            <span class="ticker-sep">/</span>
+            <span class="ticker-item">Python Engineering</span>
+            <span class="ticker-sep">/</span>
+            <span class="ticker-item">Arduino Robotics</span>
+            <span class="ticker-sep">/</span>
+            <span class="ticker-item">Web Development</span>
+            <span class="ticker-sep">/</span>
+            <span class="ticker-item">Applied AI &amp; Machine Learning</span>
+            <span class="ticker-sep">/</span>
+            <span class="ticker-item">Creative Coding</span>
+            <span class="ticker-sep">/</span>
+            <span class="ticker-item">Full-Stack Systems</span>
+            <span class="ticker-sep">/</span>
+            <span class="ticker-item">Junior Robotics</span>
+            <span class="ticker-sep">/</span>
+            <span class="ticker-item">Digital Art &amp; Logic</span>
+            <span class="ticker-sep">/</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: INTERACTIVE AGE-BAND ATELIER
+         ========================================================= -->
+    <section class="atelier-section" id="programs" aria-labelledby="atelier-heading">
+      <div class="atelier-header" data-reveal>
+        <div class="atelier-header-left">
+          <p class="section-index">02 · Age-Band Atelier</p>
+          <h2 id="atelier-heading" class="section-heading">
+            One curriculum architecture, shaped for every stage of growth.
+          </h2>
+        </div>
+        <div class="atelier-header-right">
+          <p class="section-intro">
+            Select an age band to inspect the studio environment, core tools, and original capstone work students build live with their dedicated mentor.
+          </p>
+        </div>
+      </div>
+
+      <!-- Flush Architectural Tab Strip -->
+      <div class="atelier-tabs" role="tablist" aria-label="Curriculum age bands">
+        <button
+          type="button"
+          class="atelier-tab is-active"
+          role="tab"
+          id="tab-5-8"
+          aria-selected="true"
+          aria-controls="atelier-stage"
+          data-band="5-8"
+        >
+          <span class="tab-num">Track 01</span>
+          <span class="tab-age">Ages 5–8</span>
+          <span class="tab-sub">Scratch &amp; Creative Logic</span>
+        </button>
+
+        <button
+          type="button"
+          class="atelier-tab"
+          role="tab"
+          id="tab-9-13"
+          aria-selected="false"
+          aria-controls="atelier-stage"
+          data-band="9-13"
+        >
+          <span class="tab-num">Track 02</span>
+          <span class="tab-age">Ages 9–13</span>
+          <span class="tab-sub">Python, Web &amp; Robotics</span>
+        </button>
+
+        <button
+          type="button"
+          class="atelier-tab"
+          role="tab"
+          id="tab-14-17"
+          aria-selected="false"
+          aria-controls="atelier-stage"
+          data-band="14-17"
+        >
+          <span class="tab-num">Track 03</span>
+          <span class="tab-age">Ages 14–17</span>
+          <span class="tab-sub">Full-Stack &amp; Applied AI</span>
+        </button>
+      </div>
+
+      <!-- Asymmetric Full-Bleed Photograph + Curriculum Breakdown Stage -->
+      <div class="atelier-stage" id="atelier-stage" role="tabpanel" aria-labelledby="tab-5-8">
+        <!-- Left 58%: Full-Bleed Asymmetric Photography + Flush Artifact Strip -->
+        <div class="atelier-visual-col">
+          <div class="atelier-photo-wrap">
+            <img
+              id="atelier-photo"
+              src="assets/curriculum_ages_5_8.jpg"
+              alt="Young STEMulus student ages 5 to 8 smiling while building on a laptop"
+              class="atelier-photo"
+              width="1376"
+              height="768"
+            >
+          </div>
+
+          <div class="atelier-artifact-bar">
+            <div class="artifact-thumb-wrap">
+              <img
+                id="atelier-artifact-img"
+                src="assets/anansi_story_scratch.webp"
+                alt="Anansi interactive story project created in Scratch"
+                class="artifact-thumb"
+                width="1024"
+                height="1024"
+              >
+            </div>
+            <div class="artifact-copy">
+              <span class="artifact-kicker" id="atelier-artifact-kicker">Signature Studio Project</span>
+              <p class="artifact-title" id="atelier-artifact-title">Anansi’s Webs of Wisdom &amp; Original Scratch Platformers</p>
+              <p class="artifact-note" id="atelier-artifact-note">Students storyboard characters on paper, program collision rules, and publish playable games by session eight.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 42%: 1px-Ruled Curriculum Dossier -->
+        <div class="atelier-dossier-col">
+          <div class="dossier-top">
+            <p class="dossier-eyebrow" id="dossier-eyebrow">Ages 5–8 · Early Explorers</p>
+            <h3 class="dossier-title" id="dossier-title">Scratch &amp; Creative Logic</h3>
+            <p class="dossier-summary" id="dossier-summary">
+              First contact with computational thinking through interactive stories, character animation, and visual game mechanics—turning natural play into structured reasoning.
+            </p>
+          </div>
+
+          <dl class="dossier-ledger" id="dossier-ledger">
+            <div class="ledger-row">
+              <dt>Core Tools</dt>
+              <dd id="dossier-tools">Scratch, Creative Coding, Digital Art, Junior Robotics</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Weekly Rhythm</dt>
+              <dd id="dossier-rhythm">60-minute private 1-on-1 live session · Standard (1×/wk) or Accelerated (2×/wk)</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Key Milestones</dt>
+              <dd id="dossier-milestones">Loops, events, sprites, game state, and live parent demo showcases</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Pathway Next</dt>
+              <dd id="dossier-next">Seamless bridge into Python scripting and Arduino robotics at age 9</dd>
+            </div>
+          </dl>
+
+          <div class="dossier-footer">
+            <button type="button" class="btn btn-primary dossier-cta" id="dossier-book-btn" data-select-band="Ages 5–8">
+              Book Free Discovery for Ages 5–8
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: OUTCOMES & PARENT VOICE LEDGER
+         ========================================================= -->
+    <section class="ledger-section" id="outcomes" aria-labelledby="outcomes-heading">
+      <div class="ledger-intro-row" data-reveal>
+        <div class="ledger-intro-left">
+          <p class="section-index">03 · Outcomes &amp; Parent Voices</p>
+          <h2 id="outcomes-heading" class="section-heading">
+            Honest words from families watching curiosity become craft.
+          </h2>
+        </div>
+        <div class="ledger-intro-right">
+          <p class="section-intro">
+            No inflated claims or staged endorsements—just real progress observed live at the kitchen table across Africa, Europe, North America, and Australia.
+          </p>
+        </div>
+      </div>
+
+      <!-- Upper Editorial Spread: Real Parent/Child Photo + Real Parent Quotes -->
+      <div class="voice-spread">
+        <figure class="voice-photo-column" data-reveal>
+          <div class="voice-photo-frame">
+            <img
+              src="assets/excited_parent_child.png"
+              alt="Mother and son celebrating as his custom Scratch platformer runs live on his laptop"
+              class="voice-photo"
+              width="1536"
+              height="1024"
+              loading="lazy"
+            >
+          </div>
+          <figcaption class="voice-figcaption">
+            <span class="figcaption-quote">“He built a Scratch game. I watched it happen live.”</span>
+            <span class="figcaption-credit">Daniel’s mum · Scratch Creators Programme</span>
+          </figcaption>
+        </figure>
+
+        <div class="voice-quotes-column" data-reveal>
+          <article class="voice-entry">
+            <p class="voice-entry-num">Parent Record 01</p>
+            <blockquote class="voice-blockquote">
+              “I honestly didn’t expect this. He sat down for his first session shy and unsure, and by session eight he was showing me a platformer game he’d built himself. I can’t explain the look on his face.”
+            </blockquote>
+            <div class="voice-attribution">
+              <span class="voice-author">Daniel’s mum</span>
+              <span class="voice-detail">Scratch Creators · Nigeria</span>
+            </div>
+          </article>
+
+          <article class="voice-entry">
+            <p class="voice-entry-num">Parent Record 02</p>
+            <blockquote class="voice-blockquote">
+              “What sold me was that nobody tried to sell me anything. The first class was free, no pitch at the end—just the mentor saying ‘she’s a natural, here’s where we’d go next.’ We enrolled the same night.”
+            </blockquote>
+            <div class="voice-attribution">
+              <span class="voice-author">Amara’s dad</span>
+              <span class="voice-detail">Python Power · Abuja</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Lower Clean 1px-Ruled Metrics Table -->
+      <div class="metrics-ledger" data-reveal aria-label="STEMulus academy outcomes">
+        <div class="metrics-ledger-head">
+          <span>Figure</span>
+          <span>Dimension</span>
+          <span>Evidence &amp; Scope</span>
+        </div>
+
+        <div class="metrics-row">
+          <div class="metrics-figure">14+</div>
+          <div class="metrics-label">Programs</div>
+          <div class="metrics-desc">Dedicated pathways spanning Scratch, Python, Web Development, Arduino Robotics, Applied AI, Digital Art, and Academic Foundations.</div>
+        </div>
+
+        <div class="metrics-row">
+          <div class="metrics-figure">1-on-1</div>
+          <div class="metrics-label">Live Mentors</div>
+          <div class="metrics-desc">100% private live instruction with personally vetted builders and engineers—never pre-recorded videos or crowded group rooms.</div>
+        </div>
+
+        <div class="metrics-row">
+          <div class="metrics-figure">4.9 / 5</div>
+          <div class="metrics-label">Parent Rating</div>
+          <div class="metrics-desc">Verified parent satisfaction across discovery sessions, live milestone demos, and ongoing student portfolios.</div>
+        </div>
+
+        <div class="metrics-row">
+          <div class="metrics-figure">3</div>
+          <div class="metrics-label">Continents</div>
+          <div class="metrics-desc">Active students and mentors operating across Africa, Europe, and North America—with flexible scheduling worldwide.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: INTERACTIVE DISCOVERY SESSION BOOKING
+         ========================================================= -->
+    <section class="booking-section" id="book" aria-labelledby="booking-heading">
+      <div class="booking-grid">
+        <!-- Left Architectural Brief -->
+        <div class="booking-info" data-reveal>
+          <p class="section-index">04 · Free Discovery Session</p>
+          <h2 id="booking-heading" class="section-heading">
+            Begin with a free 45-minute live build session.
+          </h2>
+          <p class="booking-lead">
+            No credit card, no high-pressure sales pitch. Your child builds a working mini-project live with a dedicated STEMulus mentor while we map the right long-term track for their age and curiosity.
+          </p>
+
+          <ol class="booking-steps">
+            <li class="booking-step">
+              <span class="step-idx">01</span>
+              <div>
+                <h3 class="step-title">Choose age band &amp; time zone</h3>
+                <p class="step-desc">We match your child with a vetted mentor aligned to their age group and family schedule.</p>
+              </div>
+            </li>
+            <li class="booking-step">
+              <span class="step-idx">02</span>
+              <div>
+                <h3 class="step-title">Build live together for 45 minutes</h3>
+                <p class="step-desc">Your child plans on paper and ships a first interactive game, script, or simulation in session one.</p>
+              </div>
+            </li>
+            <li class="booking-step">
+              <span class="step-idx">03</span>
+              <div>
+                <h3 class="step-title">Receive a tailored roadmap</h3>
+                <p class="step-desc">After class, your mentor shares honest feedback and a clear multi-month learning plan by email.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="booking-direct-contact">
+            <span class="direct-label">Direct Academic Desk</span>
+            <a href="mailto:stemulusclubs@gmail.com" class="direct-email">stemulusclubs@gmail.com</a>
+          </div>
+        </div>
+
+        <!-- Right Flat Integrated Booking Form -->
+        <div class="booking-form-wrap" data-reveal>
+          <form id="discovery-form" class="discovery-form" novalidate>
+            <div class="form-header">
+              <h3 class="form-title">Reserve a Discovery Session</h3>
+              <p class="form-note">Confirmation sent within 24 hours · Free · No card required</p>
+            </div>
+
+            <div class="form-field">
+              <span class="field-label" id="age-band-label">Student Age Band</span>
+              <div class="age-segment-group" role="radiogroup" aria-labelledby="age-band-label">
+                <button type="button" class="age-segment is-selected" role="radio" aria-checked="true" data-age-value="Ages 5–8">Ages 5–8</button>
+                <button type="button" class="age-segment" role="radio" aria-checked="false" data-age-value="Ages 9–13">Ages 9–13</button>
+                <button type="button" class="age-segment" role="radio" aria-checked="false" data-age-value="Ages 14–17">Ages 14–17</button>
+              </div>
+              <input type="hidden" name="ageBand" id="input-age-band" value="Ages 5–8">
+            </div>
+
+            <div class="form-row-two">
+              <div class="form-field">
+                <label for="parent-name" class="field-label">Parent or Guardian Name</label>
+                <input type="text" id="parent-name" name="parentName" class="field-input" placeholder="e.g., Adaora Okafor" required autocomplete="name">
+              </div>
+              <div class="form-field">
+                <label for="parent-email" class="field-label">Email Address</label>
+                <input type="email" id="parent-email" name="parentEmail" class="field-input" placeholder="name@example.com" required autocomplete="email">
+              </div>
+            </div>
+
+            <div class="form-row-two">
+              <div class="form-field">
+                <label for="interest-track" class="field-label">Primary Discipline Interest</label>
+                <select id="interest-track" name="track" class="field-input field-select">
+                  <option value="Scratch & Creative Logic">Scratch &amp; Creative Logic</option>
+                  <option value="Python & Web Engineering">Python &amp; Web Engineering</option>
+                  <option value="Arduino Robotics & Hardware">Arduino Robotics &amp; Hardware</option>
+                  <option value="Applied AI & Machine Learning">Applied AI &amp; Machine Learning</option>
+                  <option value="Mentor Recommendation">Not sure yet — recommend during session</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="time-zone" class="field-label">Preferred Time Zone</label>
+                <select id="time-zone" name="timezone" class="field-input field-select">
+                  <option value="UK / GMT–BST">United Kingdom (GMT / BST)</option>
+                  <option value="US Eastern / EST–EDT">United States — Eastern</option>
+                  <option value="US Pacific / PST–PDT">United States — Pacific</option>
+                  <option value="Canada / EST–MST">Canada (Eastern / Mountain)</option>
+                  <option value="West Africa / WAT">Nigeria &amp; West Africa (WAT)</option>
+                  <option value="Australia / AEST">Australia (AEST)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="student-note" class="field-label">What excites your child right now? (Optional)</label>
+              <textarea id="student-note" name="note" class="field-input field-textarea" rows="2" placeholder="Games, storytelling, building gadgets, math puzzles, or brand new to coding..."></textarea>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" aria-live="assertive" hidden></p>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn btn-primary btn-full">Request Free Discovery Session</button>
+            </div>
+          </form>
+
+          <!-- Flat Integrated Confirmation State -->
+          <div id="booking-confirmation" class="booking-confirmation" hidden tabindex="-1">
+            <div class="confirmation-bar">
+              <span class="active-square" aria-hidden="true"></span>
+              <span>Discovery Request Logged</span>
+            </div>
+            <h3 class="confirmation-heading">Your child’s studio session is queued.</h3>
+            <p class="confirmation-copy" id="confirmation-summary"></p>
+
+            <dl class="confirmation-ledger" id="confirmation-ledger"></dl>
+
+            <div class="confirmation-actions">
+              <a id="confirmation-mailto" href="mailto:stemulusclubs@gmail.com" class="btn btn-primary">Send Copy to STEMulus Desk</a>
+              <button type="button" id="book-another-btn" class="btn btn-secondary">Book for Another Child</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FLAT ARCHITECTURAL FOOTER
+       ========================================================= -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <a href="#top" class="footer-brand-lockup">
+          <img src="assets/favicon.png" alt="STEMulus mark" width="28" height="28">
+          <span>STEMulus Kids Tech</span>
+        </a>
+        <p class="footer-tagline">Don’t just use tech. Build it.</p>
+        <p class="footer-about">
+          Private 1-on-1 live coding, robotics, web development, and AI mentorship for learners ages 5–17 across three continents.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-head">Age Tracks</p>
+        <a href="#programs" class="footer-link" data-jump-band="5-8">Ages 5–8 · Scratch &amp; Logic</a>
+        <a href="#programs" class="footer-link" data-jump-band="9-13">Ages 9–13 · Python &amp; Robotics</a>
+        <a href="#programs" class="footer-link" data-jump-band="14-17">Ages 14–17 · Full-Stack &amp; AI</a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-head">Academy</p>
+        <a href="#manifesto" class="footer-link">Teaching Philosophy</a>
+        <a href="#outcomes" class="footer-link">Outcomes &amp; Parent Voices</a>
+        <a href="#book" class="footer-link">Free 45-Min Discovery Session</a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-head">Contact</p>
+        <a href="mailto:stemulusclubs@gmail.com" class="footer-link">stemulusclubs@gmail.com</a>
+        <span class="footer-static">STEMulus Innovations LTD</span>
+        <span class="footer-static">Est. 2023 · Global Online Academy</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-legal">© 2026 STEMulus Innovations LTD · Est. 2023. All rights reserved.</p>
+      <p class="footer-legal">Live 1-on-1 Mentorship · Ages 5–17 · Rated 4.9/5 by Parents</p>
+    </div>
+
+    <div class="footer-wordmark-bar" aria-hidden="true">
+      <span class="footer-wordmark">STEMulus</span>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

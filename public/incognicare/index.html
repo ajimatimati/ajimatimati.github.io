@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IncogniCare — Maximum health outcome, minimum social exposure. Private, confidential telehealth architecture for dignified clinical care." />
+  <title>IncogniCare — Confidential Clinical Telehealth</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230F1114'/%3E%3Cpath d='M16 4l9 3.6v7.8c0 5.9-3.9 10.7-9 12.6-5.1-1.9-9-6.7-9-12.6V7.6L16 4z' fill='none' stroke='%23F1EFEA' stroke-width='1.8'/%3E%3Cpath d='M16 11v8M12 15h8' stroke='%236E9E8B' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       SECTION 1 · ACTIVE MOTION CLINICAL HERO (100vh Asymmetric Split)
+       ====================================================================== -->
+  <section class="hero" id="top" aria-label="IncogniCare Hero">
+    <!-- Left Editorial Column -->
+    <div class="hero-left">
+      <header class="site-header">
+        <a href="#top" class="brand" aria-label="IncogniCare Home">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assets/logo.png" alt="" width="640" height="640" />
+          </span>
+          <span class="brand-name">IncogniCare</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="#architecture">Architecture</a>
+          <a href="#pathways">Care Pathways</a>
+          <a href="#ecosystem">Ecosystem</a>
+          <a href="#access">Access</a>
+        </nav>
+      </header>
+
+      <div class="hero-editorial">
+        <p class="eyebrow">PRIVATE CLINICAL TELEHEALTH · NIGERIA</p>
+        <h1 class="hero-title">Maximum health outcome, minimum social exposure.</h1>
+        <p class="hero-lead">
+          Consult verified physicians, order confidential diagnostics, and receive unmarked pharmacy fulfillment under a stateless pseudonymous identity designed for human dignity.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" data-open-modal>
+            Begin Private Consult
+          </button>
+          <a href="#architecture" class="btn btn-secondary">
+            How Privacy Works
+          </a>
+        </div>
+
+        <dl class="hero-metrics" aria-label="Platform Architectural Guarantees">
+          <div class="metric-item">
+            <dt>Session Identity</dt>
+            <dd>#GH-4821-LAG</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Verification</dt>
+            <dd>Stateless SHA-256 PIN</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Emergency Ready</dt>
+            <dd>24/7 SARC &amp; SafeHaven</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="session-bar" aria-live="polite">
+        <div class="session-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="session-label">End-to-End Stateless Session · Zero Identity Leakage</span>
+        </div>
+        <div class="session-hash" id="session-fingerprint">SHA-256 · 8F4C·E91A</div>
+      </div>
+    </div>
+
+    <!-- Right Flush Architectural Dark-Clinical Motion Viewport -->
+    <div class="hero-right">
+      <div class="stage-topbar">
+        <span class="stage-topbar-left">STATELESS PRIVACY ENCLAVE</span>
+        <span class="stage-topbar-right">
+          <span class="status-dot status-dot-sm" aria-hidden="true"></span>
+          <span>60 HZ TELEMETRY · ACTIVE</span>
+        </span>
+      </div>
+
+      <div class="kinetic-viewport" id="kinetic-viewport">
+        <!-- Back 60fps canvas: breathing precision telemetry contours & rear 3D meridian rings -->
+        <canvas id="hero-canvas-back" class="kinetic-canvas" aria-hidden="true"></canvas>
+
+        <!-- Layered anatomical wireframe (graded to warm bone & subtle clinical sage) -->
+        <div class="wireframe-layer" id="wireframe-layer">
+          <img
+            src="assets/human-wireframe.png"
+            alt="Anatomical clinical telemetry visualization protected by stateless privacy contours"
+            class="wireframe-img"
+            width="640"
+            height="640"
+          />
+        </div>
+
+        <!-- Front 60fps canvas: front 3D meridian arcs, focus reticle & live clinical pulse waveform -->
+        <canvas id="hero-canvas-front" class="kinetic-canvas kinetic-canvas-front" aria-hidden="true"></canvas>
+
+        <!-- Quiet calibration corner metadata inside viewport -->
+        <div class="viewport-meta viewport-meta-tl" aria-hidden="true">
+          <span>ENCLAVE</span>
+          <span id="meta-enclave-code">ID #GH-4821-LAG</span>
+        </div>
+        <div class="viewport-meta viewport-meta-tr" aria-hidden="true">
+          <span>COHERENCE</span>
+          <span id="meta-bpm">62 BPM · CALM</span>
+        </div>
+
+        <!-- Waveform baseline caption nestled cleanly over bottom canvas strip -->
+        <div class="waveform-meta" aria-hidden="true">
+          <span>BIOMETRIC BASELINE · ANONYMIZED</span>
+          <span id="waveform-stage-code">STAGE 01 / 03</span>
+        </div>
+      </div>
+
+      <!-- Integrated Flush Bottom Care-Stage Readout Bar (2.2s smooth cycle) -->
+      <div class="stage-bar" role="region" aria-label="Care Pathway Progression">
+        <div class="stage-readout">
+          <div class="stage-readout-active">
+            <span class="status-dot status-dot-sm" aria-hidden="true"></span>
+            <span class="stage-readout-title" id="stage-active-title">01 · Anonymous Clinical Triage</span>
+          </div>
+          <p class="stage-readout-desc" id="stage-active-desc">
+            Pseudonymous Ghost ID assigned without legal name or walk-in record.
+          </p>
+        </div>
+
+        <div class="stage-tabs" role="tablist" aria-label="Hero Clinical Stages">
+          <button
+            type="button"
+            class="stage-tab is-active"
+            role="tab"
+            aria-selected="true"
+            data-stage-index="0"
+          >
+            <span class="stage-progress-track" aria-hidden="true">
+              <span class="stage-progress-fill"></span>
+            </span>
+            <span class="stage-tab-label">01 · Anonymous Clinical Triage</span>
+          </button>
+
+          <button
+            type="button"
+            class="stage-tab"
+            role="tab"
+            aria-selected="false"
+            data-stage-index="1"
+          >
+            <span class="stage-progress-track" aria-hidden="true">
+              <span class="stage-progress-fill"></span>
+            </span>
+            <span class="stage-tab-label">02 · Encrypted Physician Consult</span>
+          </button>
+
+          <button
+            type="button"
+            class="stage-tab"
+            role="tab"
+            aria-selected="false"
+            data-stage-index="2"
+          >
+            <span class="stage-progress-track" aria-hidden="true">
+              <span class="stage-progress-fill"></span>
+            </span>
+            <span class="stage-tab-label">03 · Unmarked Discreet Delivery</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- ====================================================================
+         SECTION 2 · PRIVACY ARCHITECTURE MANIFESTO & HORIZONTAL NUMBERED LEDGER
+         ==================================================================== -->
+    <section class="section section-architecture" id="architecture" aria-labelledby="arch-heading">
+      <div class="container">
+        <div class="manifesto-band reveal">
+          <div class="section-kicker">
+            <span class="kicker-num">01</span>
+            <span class="kicker-sep" aria-hidden="true">/</span>
+            <span class="kicker-label">PRIVACY ARCHITECTURE</span>
+          </div>
+
+          <div class="manifesto-body">
+            <h2 class="manifesto-statement" id="arch-heading">
+              Privacy is not secrecy. It is the baseline architecture of dignified clinical care.
+            </h2>
+            <p class="manifesto-copy">
+              Millions delay necessary medical attention out of fear of social exposure, stigma, or breached clinic records. IncogniCare decouples identity from treatment across every layer — from stateless authentication to unmarked courier handover — so patients receive specialist care with complete peace of mind.
+            </p>
+          </div>
+        </div>
+
+        <ol class="architecture-ledger reveal" aria-label="Four Pillars of Privacy Architecture">
+          <li class="ledger-col">
+            <div class="ledger-head">
+              <span class="ledger-index">01</span>
+              <span class="ledger-code">SHA-256 · JWT 15M</span>
+            </div>
+            <h3 class="ledger-title">Stateless Hashed-PIN Auth</h3>
+            <p class="ledger-desc">
+              Email lookup keys and user-defined 6-digit passcodes are hashed with SHA-256 before database verification. Short-lived 15-minute access tokens pair with 30-day hashed refresh rotation — eliminating brittle in-memory SMS OTP failures across serverless instances.
+            </p>
+            <div class="ledger-foot">Zero Plaintext Credentials</div>
+          </li>
+
+          <li class="ledger-col">
+            <div class="ledger-head">
+              <span class="ledger-index">02</span>
+              <span class="ledger-code">PSEUDONYMOUS #GH-ID</span>
+            </div>
+            <h3 class="ledger-title">Zero-Exposure Consultation Room</h3>
+            <p class="ledger-desc">
+              Every patient interacts through a generated clinical handle such as #GH-4821-LAG. Real-time text and video consultations, digital e-prescriptions, and lab orders flow seamlessly without revealing legal names or residential history to clinicians.
+            </p>
+            <div class="ledger-foot">Clinical Context Only</div>
+          </li>
+
+          <li class="ledger-col">
+            <div class="ledger-head">
+              <span class="ledger-index">03</span>
+              <span class="ledger-code">4-DIGIT HANDOVER</span>
+            </div>
+            <h3 class="ledger-title">Discreet Unmarked Rx Logistics</h3>
+            <p class="ledger-desc">
+              Partner pharmacies fulfill prescriptions under blinded #ORD references sealed in plain matte packaging. Couriers deliver to neutral pickup lockers or chosen drop points, unlocking release strictly through a private 4-digit recipient code.
+            </p>
+            <div class="ledger-foot">Blinded Fulfillment Chain</div>
+          </li>
+
+          <li class="ledger-col">
+            <div class="ledger-head">
+              <span class="ledger-index">04</span>
+              <span class="ledger-code">CDN · OFFLINE SHELL</span>
+            </div>
+            <h3 class="ledger-title">Decoupled PWA Offline Shell</h3>
+            <p class="ledger-desc">
+              Served globally as a lightweight Progressive Web App decoupled from serverless APIs and PostgreSQL storage. Deterministic cache hygiene prevents stale shells while keeping SafeHaven guidance and wellness tools reachable on constrained networks.
+            </p>
+            <div class="ledger-foot">Resilient Mobile Delivery</div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3 · INTERACTIVE CARE PATHWAYS STAGE
+         ==================================================================== -->
+    <section class="section section-pathways" id="pathways" aria-labelledby="pathways-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-kicker">
+            <span class="kicker-num">02</span>
+            <span class="kicker-sep" aria-hidden="true">/</span>
+            <span class="kicker-label">CARE PATHWAYS</span>
+          </div>
+          <div class="section-header-text">
+            <h2 class="section-title" id="pathways-heading">Four private pathways, one calm clinical standard.</h2>
+            <p class="section-subtitle">
+              Select a care domain to inspect how clinical consultation, laboratory testing, pharmacy fulfillment, and crisis support operate without social exposure.
+            </p>
+          </div>
+        </div>
+
+        <div class="pathways-stage reveal">
+          <!-- Left Interactive Pathway Index -->
+          <div class="pathways-rail" role="tablist" aria-label="Care Pathways" aria-orientation="vertical">
+            <button
+              type="button"
+              class="pathway-trigger is-active"
+              role="tab"
+              aria-selected="true"
+              aria-controls="pathway-panel"
+              data-pathway="sexual-health"
+            >
+              <span class="pathway-num">01</span>
+              <span class="pathway-meta">
+                <span class="pathway-name">Sexual &amp; Reproductive Health</span>
+                <span class="pathway-brief">At-home STI testing, partner labs, and discreet physician follow-up.</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="pathway-trigger"
+              role="tab"
+              aria-selected="false"
+              aria-controls="pathway-panel"
+              data-pathway="mental-wellness"
+            >
+              <span class="pathway-num">02</span>
+              <span class="pathway-meta">
+                <span class="pathway-name">Mental Wellness</span>
+                <span class="pathway-brief">Guided breathing, sensory grounding, private journal, and counselling.</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="pathway-trigger"
+              role="tab"
+              aria-selected="false"
+              aria-controls="pathway-panel"
+              data-pathway="discreet-pharmacy"
+            >
+              <span class="pathway-num">03</span>
+              <span class="pathway-meta">
+                <span class="pathway-name">Discreet Pharmacy</span>
+                <span class="pathway-brief">Verified e-prescriptions in plain packaging with 4-digit PIN release.</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="pathway-trigger"
+              role="tab"
+              aria-selected="false"
+              aria-controls="pathway-panel"
+              data-pathway="safehaven"
+            >
+              <span class="pathway-num">04</span>
+              <span class="pathway-meta">
+                <span class="pathway-name">SafeHaven Support</span>
+                <span class="pathway-brief">24/7 SARC directory, forensic guidance, and dual-PIN duress log.</span>
+              </span>
+            </button>
+          </div>
+
+          <!-- Right Cross-Fading Visual & Clinical Dossier -->
+          <div class="pathway-display" id="pathway-panel" role="tabpanel">
+            <div class="pathway-visual-frame">
+              <img
+                src="assets/story_2.png"
+                alt="Discreet home health test kit resting calmly on a dark marble entryway table"
+                class="pathway-photo is-active"
+                data-photo-id="sexual-health"
+                width="640"
+                height="640"
+              />
+              <img
+                src="assets/story_3.png"
+                alt="Confidential clinician standing calmly behind frosted architectural privacy glass"
+                class="pathway-photo"
+                data-photo-id="mental-wellness"
+                width="640"
+                height="640"
+              />
+              <img
+                src="assets/story_1.png"
+                alt="Encrypted mobile healthcare interface for discreet prescription ordering"
+                class="pathway-photo"
+                data-photo-id="discreet-pharmacy"
+                width="640"
+                height="640"
+              />
+              <img
+                src="assets/story_3.png"
+                alt="Trauma-informed specialist clinical support protected by architectural privacy glass"
+                class="pathway-photo pathway-photo-safehaven"
+                data-photo-id="safehaven"
+                width="640"
+                height="640"
+              />
+
+              <div class="pathway-photo-vignette" aria-hidden="true"></div>
+              <div class="pathway-photo-caption">
+                <span id="pathway-ref">PATHWAY 01 · DIAGNOSTIC PRIVACY</span>
+                <span id="pathway-guarantee">RESULT ACCESS · PATIENT &amp; PHYSICIAN ONLY</span>
+              </div>
+            </div>
+
+            <div class="pathway-dossier">
+              <div class="pathway-dossier-head">
+                <h3 class="pathway-dossier-title" id="pathway-title">Sexual &amp; Reproductive Health</h3>
+                <p class="pathway-dossier-summary" id="pathway-summary">
+                  Order certified at-home STI screening kits or book blinded partner laboratory panels under an anonymous investigation reference. Results transmit directly to your encrypted chart with immediate physician treatment guidance.
+                </p>
+              </div>
+
+              <dl class="pathway-specs" id="pathway-specs">
+                <div class="spec-cell">
+                  <dt>Home Diagnostics</dt>
+                  <dd>Discreet certified STI &amp; reproductive kits</dd>
+                </div>
+                <div class="spec-cell">
+                  <dt>Partner Lab Reference</dt>
+                  <dd>Blinded #INV specimen tracking</dd>
+                </div>
+                <div class="spec-cell">
+                  <dt>Clinical Follow-Up</dt>
+                  <dd>Immediate anonymous physician review</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4 · CLINICAL ECOSYSTEM MATRIX (2-Column Ruled Architectural Directory)
+         ==================================================================== -->
+    <section class="section section-ecosystem" id="ecosystem" aria-labelledby="ecosystem-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-kicker">
+            <span class="kicker-num">03</span>
+            <span class="kicker-sep" aria-hidden="true">/</span>
+            <span class="kicker-label">CLINICAL ECOSYSTEM</span>
+          </div>
+          <div class="section-header-text">
+            <h2 class="section-title" id="ecosystem-heading">Six verified roles, compartmentalized by design.</h2>
+            <p class="section-subtitle">
+              Every participant in the IncogniCare network operates inside a strict role boundary — seeing only the clinical or logistical facts required to complete their step safely.
+            </p>
+          </div>
+        </div>
+
+        <div class="ecosystem-matrix reveal" role="list" aria-label="IncogniCare Ecosystem Roles">
+          <article class="role-cell" role="listitem">
+            <div class="role-top">
+              <span class="role-index">01</span>
+              <span class="role-tag">IDENTITY · #GH-XXXX-LAG</span>
+            </div>
+            <h3 class="role-name">Patient</h3>
+            <p class="role-desc">
+              Holds sovereign control over a pseudonymous Ghost ID, prepaid care wallet, private consultation history, diagnostic PDFs, and an optional dual-PIN SafeHaven enclave.
+            </p>
+            <div class="role-boundary">
+              <span>Controls: Full clinical record &amp; consent</span>
+              <span>Protected: Legal name &amp; social identity</span>
+            </div>
+          </article>
+
+          <article class="role-cell" role="listitem">
+            <div class="role-top">
+              <span class="role-index">02</span>
+              <span class="role-tag">CLEARANCE · CLINICAL ONLY</span>
+            </div>
+            <h3 class="role-name">Verified Physician</h3>
+            <p class="role-desc">
+              Credentialed medical doctors conduct live encrypted text and video sessions, issue digital e-prescriptions, and request lab investigations without seeing legal patient identifiers.
+            </p>
+            <div class="role-boundary">
+              <span>Sees: Symptoms, age, sex &amp; Ghost ID</span>
+              <span>Never sees: Legal name or street address</span>
+            </div>
+          </article>
+
+          <article class="role-cell" role="listitem">
+            <div class="role-top">
+              <span class="role-index">03</span>
+              <span class="role-tag">REFERENCE · #ORD-XXXX</span>
+            </div>
+            <h3 class="role-name">Partner Pharmacy</h3>
+            <p class="role-desc">
+              Licensed dispensaries verify signed digital prescriptions by blinded order ID, assemble exact dosages, and seal medications in tamper-evident unmarked matte boxes.
+            </p>
+            <div class="role-boundary">
+              <span>Sees: Medication list &amp; #ORD token</span>
+              <span>Never sees: Consultation notes or caller ID</span>
+            </div>
+          </article>
+
+          <article class="role-cell" role="listitem">
+            <div class="role-top">
+              <span class="role-index">04</span>
+              <span class="role-tag">SPECIMEN · #INV-XXXX</span>
+            </div>
+            <h3 class="role-name">Lab Scientist</h3>
+            <p class="role-desc">
+              Certified laboratory scientists claim diagnostic orders for FBC, STI screening, urinalysis, or imaging under blinded specimen IDs and upload encrypted PDF reports straight to the chart.
+            </p>
+            <div class="role-boundary">
+              <span>Sees: Requested panel &amp; #INV ID</span>
+              <span>Never sees: Private patient identity</span>
+            </div>
+          </article>
+
+          <article class="role-cell" role="listitem">
+            <div class="role-top">
+              <span class="role-index">05</span>
+              <span class="role-tag">HANDOVER · 4-DIGIT PIN</span>
+            </div>
+            <h3 class="role-name">Courier Rider</h3>
+            <p class="role-desc">
+              Dedicated dispatch riders transport neutral parcels to residential drop-offs or discreet pickup lockers, verifying delivery exclusively through a one-time 4-digit handover code.
+            </p>
+            <div class="role-boundary">
+              <span>Sees: Drop zone &amp; masked parcel code</span>
+              <span>Never sees: Medication or clinical contents</span>
+            </div>
+          </article>
+
+          <article class="role-cell" role="listitem">
+            <div class="role-top">
+              <span class="role-index">06</span>
+              <span class="role-tag">PROTOCOL · 24/7 TRAUMA CARE</span>
+            </div>
+            <h3 class="role-name">SARC Officer</h3>
+            <p class="role-desc">
+              Specialist Sexual Assault Referral Centre clinicians deliver round-the-clock crisis support, evidence preservation guidance, and immediate medical referrals — with reporting left strictly to the survivor.
+            </p>
+            <div class="role-boundary">
+              <span>Provides: Trauma-informed care &amp; triage</span>
+              <span>Respects: Survivor-led consent at every step</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5 · CALM PRIVATE ACCESS CTA & MINIMAL FOOTER
+         ==================================================================== -->
+    <section class="section-access" id="access" aria-labelledby="access-heading">
+      <div class="container">
+        <div class="access-sanctum reveal">
+          <div class="section-kicker access-kicker">
+            <span class="kicker-num">04</span>
+            <span class="kicker-sep" aria-hidden="true">/</span>
+            <span class="kicker-label">PRIVATE ACCESS</span>
+          </div>
+
+          <h2 class="access-title" id="access-heading">Supportive. Confidential. Yours.</h2>
+          <p class="access-copy">
+            Initialize a stateless consultation session, request discreet laboratory diagnostics, or review 24/7 SafeHaven protocols — without leaving an exposed medical footprint.
+          </p>
+
+          <div class="access-actions">
+            <button type="button" class="btn btn-primary" data-open-modal>
+              Begin Private Consult
+            </button>
+            <button type="button" class="btn btn-secondary" id="explore-safehaven-btn">
+              Review SafeHaven Protocols
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="IncogniCare Top">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assets/logo.png" alt="" width="640" height="640" />
+          </span>
+          <span class="brand-name">IncogniCare</span>
+        </a>
+        <p class="footer-tagline">Confidential clinical telehealth built for human dignity.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#architecture">Architecture</a>
+        <a href="#pathways">Care Pathways</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#access">Private Access</a>
+      </nav>
+
+      <div class="footer-meta">
+        <span>Stateless Hashed-PIN Architecture</span>
+        <span>Decoupled PWA · Zero Identity Leakage</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       STANDALONE PRIVATE SESSION PREVIEW MODAL (100% Client-Side, Closed by Default)
+       ====================================================================== -->
+  <div class="modal-backdrop" id="consult-modal" hidden aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div>
+          <p class="modal-eyebrow">STATELESS SESSION INITIALIZATION</p>
+          <h2 class="modal-title" id="modal-title">Create Your Private Handle</h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">Close</button>
+      </div>
+
+      <form class="modal-form" id="session-form" novalidate>
+        <p class="modal-copy">
+          Experience how IncogniCare derives a local SHA-256 verification digest and pseudonymous Ghost ID in your browser — zero plaintext data transmitted.
+        </p>
+
+        <div class="form-field">
+          <label for="care-domain">Care Pathway</label>
+          <select id="care-domain" name="domain">
+            <option value="Sexual &amp; Reproductive Health">Sexual &amp; Reproductive Health</option>
+            <option value="Mental Wellness">Mental Wellness</option>
+            <option value="Discreet Pharmacy">Discreet Pharmacy</option>
+            <option value="SafeHaven Support">SafeHaven Support</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="pin-input">6-Digit Private Passcode (Local Simulation)</label>
+          <input
+            type="password"
+            id="pin-input"
+            name="pin"
+            inputmode="numeric"
+            maxlength="6"
+            placeholder="Enter 6 digits"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="modal-result" id="modal-result" hidden>
+          <div class="modal-result-row">
+            <span>Assigned Ghost ID</span>
+            <strong id="generated-ghost-id">#GH-4821-LAG</strong>
+          </div>
+          <div class="modal-result-row">
+            <span>SHA-256 Digest</span>
+            <strong id="generated-hash"></strong>
+          </div>
+          <div class="modal-result-row">
+            <span>Session Status</span>
+            <strong>Ready · Local Stateless Preview</strong>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Generate Stateless Handle</button>
+          <button type="button" class="btn btn-secondary" id="modal-dismiss">Return to Page</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
