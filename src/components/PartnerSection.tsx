@@ -1,5 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { ArrowUpRight } from 'lucide-react';
 import { MARQUEE_PROJECTS } from '../data/projects';
+import { EngagementOption } from '../data/contact';
 import { Button } from './Button';
 import { useInViewAnimation } from '../hooks/useInViewAnimation';
 
@@ -13,13 +15,18 @@ interface TrailItem {
   createdAt: number;
 }
 
-const CONTACT_MAILTO =
-  'mailto:ajimatimati@gmail.com?subject=Let%E2%80%99s%20Build%20Together%20%E2%80%94%20Olalekan%20Ajimati';
+interface PartnerSectionProps {
+  onOpenChat: (contextLabel: string) => void;
+  onOpenQuote: (engagement: EngagementOption) => void;
+}
 
 const SPAWN_INTERVAL_MS = 80;
 const LIFETIME_MS = 1000;
 
-export function PartnerSection() {
+export function PartnerSection({
+  onOpenChat,
+  onOpenQuote,
+}: PartnerSectionProps) {
   const { ref: sectionRef, isInView } = useInViewAnimation<HTMLElement>(0.1);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const lastSpawnRef = useRef<number>(0);
@@ -27,7 +34,6 @@ export function PartnerSection() {
   const imageIndexRef = useRef<number>(0);
   const [trails, setTrails] = useState<TrailItem[]>([]);
 
-  // requestAnimationFrame-driven cleanup of expired trail thumbnails
   useEffect(() => {
     if (trails.length === 0) return;
 
@@ -61,7 +67,7 @@ export function PartnerSection() {
     imageIndexRef.current += 1;
     lastSpawnRef.current = now;
 
-    const rotation = Math.random() * 20 - 10; // -10 to +10 deg
+    const rotation = Math.random() * 20 - 10;
     const newItem: TrailItem = {
       id: nextIdRef.current++,
       x,
@@ -114,15 +120,15 @@ export function PartnerSection() {
           Partner with me
         </h2>
 
-        {/* Dark Pill CTA with Circular Avatar */}
+        {/* Primary Chat + Your Move Quote CTAs */}
         <div
-          className={`relative z-10 ${
+          className={`relative z-10 flex flex-col sm:flex-row items-center justify-center gap-3.5 ${
             isInView ? 'animate-fade-in-up' : 'opacity-0'
           }`}
           style={{ animationDelay: '0.2s' }}
         >
           <Button
-            href={CONTACT_MAILTO}
+            onClick={() => onOpenChat('Partnership Inquiry')}
             variant="primary"
             className="!pl-2.5 !pr-7 !py-2.5 text-sm md:text-base gap-3"
           >
@@ -132,6 +138,15 @@ export function PartnerSection() {
               className="w-10 h-10 rounded-full object-cover ring-1 ring-white/25 shrink-0"
             />
             <span>Start chat with Olalekan</span>
+          </Button>
+
+          <Button
+            onClick={() => onOpenQuote('Custom Project')}
+            variant="tertiary"
+            className="!py-4 !px-7 text-sm md:text-base"
+          >
+            <span>Your move</span>
+            <ArrowUpRight className="w-4 h-4" />
           </Button>
         </div>
       </div>

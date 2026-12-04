@@ -1,11 +1,19 @@
 import { ArrowUpRight } from 'lucide-react';
 import { Button } from './Button';
 import { useInViewAnimation } from '../hooks/useInViewAnimation';
+import {
+  CONTACT,
+  EngagementOption,
+  buildMailtoUrl,
+  buildWhatsAppUrl,
+} from '../data/contact';
 
-const CONTACT_MAILTO =
-  'mailto:ajimatimati@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20Olalekan%20Ajimati';
+interface FooterProps {
+  onOpenChat: (contextLabel: string) => void;
+  onOpenQuote: (engagement: EngagementOption) => void;
+}
 
-export function Footer() {
+export function Footer({ onOpenChat, onOpenQuote }: FooterProps) {
   const { ref, isInView } = useInViewAnimation<HTMLElement>(0.1);
 
   return (
@@ -19,10 +27,17 @@ export function Footer() {
         }`}
         style={{ animationDelay: '0.1s' }}
       >
-        {/* Left: Primary CTA */}
-        <div>
-          <Button href={CONTACT_MAILTO} variant="primary">
+        {/* Left: Primary CTAs */}
+        <div className="flex flex-wrap items-center gap-3">
+          <Button onClick={() => onOpenChat('Project Inquiry')} variant="primary">
             Start a chat
+          </Button>
+          <Button
+            onClick={() => onOpenQuote('Custom Project')}
+            variant="tertiary"
+          >
+            <span>Your move</span>
+            <ArrowUpRight className="w-4 h-4" />
           </Button>
         </div>
 
@@ -54,9 +69,25 @@ export function Footer() {
               </a>
             </nav>
 
-            <nav aria-label="External profiles" className="flex flex-col gap-3">
+            <nav aria-label="Direct contact and profiles" className="flex flex-col gap-3">
               <a
-                href="https://github.com/ajimatimati"
+                href={buildWhatsAppUrl(
+                  'Hi Olalekan, I just visited your portfolio and would love to chat.'
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-base text-[#051A24] hover:opacity-70 transition-opacity"
+              >
+                WhatsApp
+              </a>
+              <a
+                href={buildMailtoUrl('Project Inquiry — Olalekan Ajimati')}
+                className="text-base text-[#051A24] hover:opacity-70 transition-opacity"
+              >
+                Email
+              </a>
+              <a
+                href={CONTACT.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-base text-[#051A24] hover:opacity-70 transition-opacity"
@@ -64,7 +95,7 @@ export function Footer() {
                 GitHub
               </a>
               <a
-                href="https://www.linkedin.com/in/ajimatiolalekan"
+                href={CONTACT.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-base text-[#051A24] hover:opacity-70 transition-opacity"
