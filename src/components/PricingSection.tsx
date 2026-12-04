@@ -18,7 +18,7 @@ export function PricingSection({
     <section id="services" ref={ref} className="w-full py-12 px-6">
       <div className="max-w-[1200px] mx-auto flex md:justify-end">
         <div className="w-full md:max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-8">
-          {/* Card 1: Dark — Monthly Partnership */}
+          {/* Card 1: Dark | Monthly Partnership */}
           <div
             className={`rounded-[40px] bg-[#051A24] px-10 pt-10 pb-10 flex flex-col justify-between min-h-[390px] shadow-[0_12px_36px_rgba(5,26,36,0.18),inset_0_2px_10px_rgba(255,255,255,0.18)] ${
               isInView ? 'animate-fade-in-up' : 'opacity-0'
@@ -44,7 +44,7 @@ export function PricingSection({
                 </div>
                 <p className="mt-4 pt-4 border-t border-white/10 text-xs text-[#E0EBF0]/65 leading-relaxed">
                   Ongoing product engineering, design iteration, priority
-                  turnaround, and direct WhatsApp &amp; email collaboration —
+                  turnaround, and direct WhatsApp &amp; email collaboration,
                   quoted around your roadmap.
                 </p>
               </div>
@@ -68,7 +68,7 @@ export function PricingSection({
             </div>
           </div>
 
-          {/* Card 2: Light — Custom Project */}
+          {/* Card 2: Light | Custom Project */}
           <div
             className={`rounded-[40px] bg-white px-10 pt-10 pb-10 flex flex-col justify-between min-h-[390px] shadow-[0_4px_16px_rgba(0,0,0,0.08)] border border-[#051A24]/6 ${
               isInView ? 'animate-fade-in-up' : 'opacity-0'
@@ -93,7 +93,7 @@ export function PricingSection({
                   Fixed-milestone quote · Built around your requirements
                 </div>
                 <p className="mt-4 pt-4 border-t border-[#051A24]/10 text-xs text-[#273C46]/75 leading-relaxed">
-                  From high-impact motion sites to full-stack platforms —
+                  From high-impact motion sites to full-stack platforms, with
                   architecture, UI craft, and live deployment quoted cleanly
                   after a quick brief.
                 </p>

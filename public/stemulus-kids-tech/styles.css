@@ -1,12 +1,12 @@
 /* ==========================================================================
-   STEMulus Kids Tech — MotionSite Editorial Architecture
+   STEMulus Kids Tech | MotionSite Editorial Architecture
    Palette:
      Surface:      #FAF9F6 (Warm Chalk-Ivory)
      Surface Alt:  #F3F0E8 (Warm Stone Linen)
      Ink:          #0D1B3E (Deep Royal Navy)
      Ink Muted:    #44516B (Slate Navy)
      Hairline:     #E6E2D8 (Soft Stone Rule)
-     Accent:       #D94E0F (Burnt Tangerine — CTA & active indicators ONLY)
+     Accent:       #D94E0F (Burnt Tangerine: CTA & active indicators ONLY)
    Fonts:
      Display:      Fraunces
      UI / Body:    Plus Jakarta Sans
@@ -152,7 +152,7 @@ a {
   padding-block: 1.05rem;
 }
 
-/* Subtle active indicator square — architectural, flat */
+/* Subtle active indicator square: architectural, flat */
 .active-square {
   display: inline-block;
   width: 7px;
@@ -1329,7 +1329,7 @@ a {
   border-color: var(--ink);
 }
 
-/* Right Integrated Booking Form — 100% Flush Edge-to-Edge Hairlines */
+/* Right Integrated Booking Form: 100% Flush Edge-to-Edge Hairlines */
 .booking-form-wrap {
   padding: 0;
   background-color: var(--surface);

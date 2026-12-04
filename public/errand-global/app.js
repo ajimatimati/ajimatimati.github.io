@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ERRAND GLOBAL REAL ESTATE — INTERACTIVE MOTION & PORTFOLIO ENGINE
+   ERRAND GLOBAL REAL ESTATE | INTERACTIVE MOTION & PORTFOLIO ENGINE
    ========================================================================== */
 
 (function () {
@@ -183,7 +183,7 @@
       summary: 'Dry, beaconed residential plots in Ajibode with graded access roads, power infrastructure, and serene estate security.',
       highlights: 'Good Road Network · Electricity · Secure Estate',
       image: 'assets/prop-aras-court.jpg',
-      selectValue: "Ara's Court Estate — Ajibode"
+      selectValue: "Ara's Court Estate, Ajibode"
     },
     {
       id: 'bodija-villas',
@@ -196,11 +196,11 @@
       summary: 'Architectural contemporary residences situated inside Bodija’s established residential enclave with private courtyard finishes.',
       highlights: 'Prime Bodija Enclave · Contemporary Finish · Private Compound',
       image: 'assets/prop-bodija-villas.jpg',
-      selectValue: 'Bodija Executive Villas — Bodija'
+      selectValue: 'Bodija Executive Villas, Bodija'
     },
     {
       id: 'akobo-victory',
-      name: 'Akobo Signature Plots — Victory Garden',
+      name: 'Akobo Signature Plots, Victory Garden',
       district: 'Akobo',
       type: 'Land',
       footprint: '600 sqm',
@@ -209,7 +209,7 @@
       summary: 'Perimeter-fenced gated community along the Akobo GRA corridor offering instant physical allocation upon settlement.',
       highlights: 'Dry Land · Perimeter Fencing · Instant Allocation',
       image: 'assets/prop-akobo-victory.jpg',
-      selectValue: 'Akobo Signature Plots (Victory Garden) — Akobo'
+      selectValue: 'Akobo Signature Plots (Victory Garden), Akobo'
     },
     {
       id: 'sapphire-heights',
@@ -222,7 +222,7 @@
       summary: 'Detached executive residence in Iyaganku G.R.A featuring landscaped pool terrace, 24-hour power architecture, and perimeter security.',
       highlights: 'Swimming Pool · 24h Power · G.R.A Security',
       image: 'assets/prop-iyaganku-sapphire.jpg',
-      selectValue: 'Sapphire Heights Duplex — Iyaganku G.R.A'
+      selectValue: 'Sapphire Heights Duplex, Iyaganku G.R.A'
     },
     {
       id: 'royal-palm-moniya',
@@ -235,7 +235,7 @@
       summary: 'High-appreciation investment plots positioned near the Moniya Railway Terminal and Ibadan Dry Port growth corridor.',
       highlights: 'Near Train Station · Rapid Growth Axis · Verified Survey',
       image: 'assets/prop-moniya-royal.jpg',
-      selectValue: 'Royal Palm Estate — Moniya'
+      selectValue: 'Royal Palm Estate, Moniya'
     },
     {
       id: 'green-valley-commercial',
@@ -248,7 +248,7 @@
       summary: 'Main-road facing commercial allocation on Ring Road tailored for corporate offices, retail plazas, or mixed-use development.',
       highlights: 'Main Road Frontage · High-Traffic Corridor · Plaza Ready',
       image: 'assets/prop-ringroad-commercial.jpg',
-      selectValue: 'Green Valley Commercial — Ring Road'
+      selectValue: 'Green Valley Commercial, Ring Road'
     }
   ];
 
@@ -399,7 +399,7 @@
 
       const name = (document.getElementById('client-name')?.value || '').trim();
       const phone = (document.getElementById('client-phone')?.value || '').trim();
-      const estate = document.getElementById('client-estate')?.value || "Ara's Court Estate — Ajibode";
+      const estate = document.getElementById('client-estate')?.value || "Ara's Court Estate, Ajibode";
       const mode = advisoryForm.querySelector('input[name="mode"]:checked')?.value || 'In-Person Site Tour';
 
       formFeedback.className = 'form-feedback';
@@ -419,7 +419,7 @@
       }
 
       formFeedback.classList.add('is-success');
-      formFeedback.textContent = `Inspection dossier logged for ${name} (${mode} — ${estate}). Our Ajibode advisory desk will reach you on ${phone} or you may call +234 903 287 9632 directly.`;
+      formFeedback.textContent = `Inspection dossier logged for ${name} (${mode}, ${estate}). Our Ajibode advisory desk will reach you on ${phone} or you may call +234 903 287 9632 directly.`;
       advisoryForm.reset();
     });
   }

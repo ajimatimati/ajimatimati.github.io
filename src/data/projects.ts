@@ -23,28 +23,28 @@ export interface FeaturedProject {
 export const MARQUEE_PROJECTS: MarqueeProject[] = [
   {
     id: 'sore',
-    title: 'ṢỌRẸ́ — Yoruba Fashion Maison',
+    title: 'ṢỌRẸ́: Yoruba Fashion Maison',
     video: `${base}videos/sore.mp4`,
     poster: `${base}projects/sore.webp`,
     alt: 'ṢỌRẸ́ ready-to-wear Yoruba fashion maison editorial lookbook motion hero',
   },
   {
     id: 'pagestack',
-    title: 'PageStack — 3D Monograph Bookstore',
+    title: 'PageStack: 3D Monograph Bookstore',
     video: `${base}videos/pagestack.mp4`,
     poster: `${base}projects/pagestack.webp`,
     alt: 'PageStack interactive 3D floating orbital book globe and dual-currency bookstore',
   },
   {
     id: 'dr-segun-bello',
-    title: 'Dr. Segun Bello — Epidemiology Research Portfolio',
+    title: 'Dr. Segun Bello: Epidemiology Research Portfolio',
     video: `${base}videos/dr-segun-bello.mp4`,
     poster: `${base}projects/dr-segun-bello.webp`,
     alt: 'Dr. Segun Bello University of Ibadan epidemiology and medical statistics portfolio full scroll showcase',
   },
   {
     id: 'incognicare',
-    title: 'IncogniCare — Calm Digital Healthcare',
+    title: 'IncogniCare: Calm Digital Healthcare',
     video: `${base}videos/incognicare.mp4`,
     poster: `${base}projects/incognicare.webp`,
     alt: 'IncogniCare warm welcoming digital healthcare platform with calm video hero and full patient care hub',
@@ -58,14 +58,14 @@ export const MARQUEE_PROJECTS: MarqueeProject[] = [
   },
   {
     id: 'wetag',
-    title: 'weTag — Mobility & Property Tech',
+    title: 'weTag: Mobility & Property Tech',
     video: `${base}videos/wetag.mp4`,
     poster: `${base}projects/wetag.webp`,
     alt: 'weTag Nigerian corridor carpooling, verified housing, and SPV co-ownership platform',
   },
   {
     id: 'cubani',
-    title: 'CUBANI — Culinary & Baking Institute',
+    title: 'CUBANI: Culinary & Baking Institute',
     video: `${base}videos/cubani.mp4`,
     poster: `${base}projects/cubani.webp`,
     alt: 'CUBANI Culinary, Baking and Nutrition Institute cinematic gallery platform',
@@ -106,7 +106,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     id: 'dr-segun-bello',
     name: 'Dr. Segun Bello',
     description:
-      'Academic research portfolio for Dr. Segun Bello (Reader in Epidemiology & Medical Statistics, University of Ibadan) — presenting infectious disease surveillance, systematic reviews, PubMed publications, and global health collaborations.',
+      'Academic research portfolio for Dr. Segun Bello (Reader in Epidemiology & Medical Statistics, University of Ibadan), presenting infectious disease surveillance, systematic reviews, PubMed publications, and global health collaborations.',
     stack: ['Academic Portfolio', 'Editorial Motion', 'Research Showcase', 'Responsive UI'],
     video: `${base}videos/dr-segun-bello.mp4`,
     poster: `${base}projects/dr-segun-bello.webp`,
@@ -129,7 +129,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     id: 'stemulus-kids-tech',
     name: 'STEMulus Kids Tech',
     description:
-      'Educational business platform and global brand experience for 1-on-1 youth coding, robotics, and AI mentorship — pairing flush 3D robotics video storytelling with interactive age-band pathways.',
+      'Educational business platform and global brand experience for 1-on-1 youth coding, robotics, and AI mentorship, pairing flush 3D robotics video storytelling with interactive age-band pathways.',
     stack: ['Motion Architecture', 'HTML5 Video', 'Role Dashboards', 'Brand Systems'],
     video: `${base}videos/stemulus.mp4`,
     poster: `${base}projects/stemulus.webp`,

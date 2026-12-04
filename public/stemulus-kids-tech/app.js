@@ -1,5 +1,5 @@
 /* ==========================================================================
-   STEMulus Kids Tech — MotionSite Interactive Controller
+   STEMulus Kids Tech | MotionSite Interactive Controller
    ========================================================================== */
 
 (function () {
@@ -11,17 +11,17 @@
   const HERO_TRACKS = [
     {
       index: '01',
-      title: '01 · Scratch & Creative Logic (Ages 5–8)',
+      title: '01 · Scratch & Creative Logic (Ages 5 to 8)',
       detail: 'Story-driven games, animation loops, and visual problem solving.'
     },
     {
       index: '02',
-      title: '02 · Python & Web Engineering (Ages 9–13)',
+      title: '02 · Python & Web Engineering (Ages 9 to 13)',
       detail: 'Text-based Python apps, Arduino hardware builds, and live websites.'
     },
     {
       index: '03',
-      title: '03 · Robotics & Applied AI (Ages 14–17)',
+      title: '03 · Robotics & Applied AI (Ages 14 to 17)',
       detail: 'Full-stack engineering, autonomous sensors, and applied machine learning.'
     }
   ];
@@ -142,7 +142,7 @@
   const ATELIER_DATA = {
     '5-8': {
       tabId: 'tab-5-8',
-      ageLabel: 'Ages 5–8',
+      ageLabel: 'Ages 5 to 8',
       trackValue: 'Scratch & Creative Logic',
       photo: 'assets/curriculum_ages_5_8.jpg',
       photoAlt: 'Young STEMulus student ages 5 to 8 smiling while building on a laptop',
@@ -152,18 +152,18 @@
       artifactKicker: 'Signature Studio Project',
       artifactTitle: 'Anansi’s Webs of Wisdom & Original Scratch Platformers',
       artifactNote: 'Students storyboard characters on paper, program collision rules, and publish playable games by session eight.',
-      eyebrow: 'Ages 5–8 · Early Explorers',
+      eyebrow: 'Ages 5 to 8 · Early Explorers',
       title: 'Scratch & Creative Logic',
-      summary: 'First contact with computational thinking through interactive stories, character animation, and visual game mechanics—turning natural play into structured reasoning.',
+      summary: 'First contact with computational thinking through interactive stories, character animation, and visual game mechanics, turning natural play into structured reasoning.',
       tools: 'Scratch, Creative Coding, Digital Art, Junior Robotics',
       rhythm: '60-minute private 1-on-1 live session · Standard (1×/wk) or Accelerated (2×/wk)',
       milestones: 'Loops, events, sprites, game state, and live parent demo showcases',
       next: 'Seamless bridge into Python scripting and Arduino robotics at age 9',
-      ctaText: 'Book Free Discovery for Ages 5–8'
+      ctaText: 'Book Free Discovery for Ages 5 to 8'
     },
     '9-13': {
       tabId: 'tab-9-13',
-      ageLabel: 'Ages 9–13',
+      ageLabel: 'Ages 9 to 13',
       trackValue: 'Python & Web Engineering',
       photo: 'assets/curriculum_ages_9_13.jpg',
       photoAlt: 'STEMulus student ages 9 to 13 assembling and wiring an Arduino rover in the lab',
@@ -173,18 +173,18 @@
       artifactKicker: 'Hardware & Code Build',
       artifactTitle: 'Autonomous Arduino Rovers & Interactive Python Apps',
       artifactNote: 'Learners graduate from blocks to real Python syntax, responsive HTML/CSS/JS pages, and ultrasonic sensor robots.',
-      eyebrow: 'Ages 9–13 · Junior Builders',
+      eyebrow: 'Ages 9 to 13 · Junior Builders',
       title: 'Python, Web & Robotics',
       summary: 'The decisive transition into real-world text programming and physical engineering. Students build multi-file Python games, live web portfolios, and sensor-driven hardware.',
       tools: 'Python, Pygame, HTML / CSS / JavaScript, Arduino C++ Robotics',
       rhythm: '60-minute private 1-on-1 live session · Project milestone review every 4 weeks',
       milestones: 'Functions, data structures, live hosted web URLs, and working circuit builds',
       next: 'Advances into full-stack web architecture and applied AI systems at age 14',
-      ctaText: 'Book Free Discovery for Ages 9–13'
+      ctaText: 'Book Free Discovery for Ages 9 to 13'
     },
     '14-17': {
       tabId: 'tab-14-17',
-      ageLabel: 'Ages 14–17',
+      ageLabel: 'Ages 14 to 17',
       trackValue: 'Applied AI & Machine Learning',
       photo: 'assets/curriculum_ages_14_17.jpg',
       photoAlt: 'Teenage STEMulus student ages 14 to 17 carrying a laptop outside a modern technology campus',
@@ -194,14 +194,14 @@
       artifactKicker: 'Capstone Architecture',
       artifactTitle: 'Full-Stack Web Platforms & Trained Machine Learning Models',
       artifactNote: 'Teenage builders deploy end-to-end data applications, Streamlit dashboards, neural classifiers, and GCSE/IGCSE computer science portfolios.',
-      eyebrow: 'Ages 14–17 · Future Engineers',
+      eyebrow: 'Ages 14 to 17 · Future Engineers',
       title: 'Full-Stack & Applied AI',
       summary: 'University-ready engineering mentorship. Students design real databases, ship interactive web applications, and train applied AI models they can showcase to admissions boards.',
       tools: 'Python, JavaScript Full-Stack, Streamlit, Machine Learning, Exam Prep',
       rhythm: '60-minute private 1-on-1 live session · GitHub portfolio & architecture reviews',
       milestones: 'APIs, data pipelines, deployed production web apps, and capstone defenses',
       next: 'Portfolio-ready foundation for university engineering, internships, and founder projects',
-      ctaText: 'Book Free Discovery for Ages 14–17'
+      ctaText: 'Book Free Discovery for Ages 14 to 17'
     }
   };
 
@@ -294,7 +294,7 @@
     // Dossier CTA scrolls cleanly to booking section and pre-populates selected age band + track
     if (bookBtn) {
       bookBtn.addEventListener('click', () => {
-        const ageVal = bookBtn.dataset.selectBand || 'Ages 5–8';
+        const ageVal = bookBtn.dataset.selectBand || 'Ages 5 to 8';
         const trackVal = bookBtn.dataset.selectTrack || '';
         if (typeof selectBookingAgeBand === 'function') {
           selectBookingAgeBand(ageVal, trackVal);
@@ -335,9 +335,9 @@
     if (!form || !confirmation || !hiddenAgeInput) return;
 
     const DEFAULT_TRACK_BY_AGE = {
-      'Ages 5–8': 'Scratch & Creative Logic',
-      'Ages 9–13': 'Python & Web Engineering',
-      'Ages 14–17': 'Applied AI & Machine Learning'
+      'Ages 5 to 8': 'Scratch & Creative Logic',
+      'Ages 9 to 13': 'Python & Web Engineering',
+      'Ages 14 to 17': 'Applied AI & Machine Learning'
     };
 
     let userManuallySelectedTrack = false;
@@ -395,7 +395,7 @@
       const parentEmail = (form.elements.parentEmail?.value || '').trim();
       const ageBand = hiddenAgeInput.value;
       const track = form.elements.track?.value || 'Mentor Recommendation';
-      const timezone = form.elements.timezone?.value || 'UK / GMT–BST';
+      const timezone = form.elements.timezone?.value || 'UK (GMT/BST)';
       const note = (form.elements.note?.value || '').trim();
 
       if (parentName.length < 2) {
@@ -436,7 +436,7 @@
         ledgerEl.appendChild(rowDiv);
       });
 
-      const subject = encodeURIComponent(`STEMulus Discovery Session Request — ${ageBand}`);
+      const subject = encodeURIComponent(`STEMulus Discovery Session Request | ${ageBand}`);
       const bodyLines = [
         `Parent Name: ${parentName}`,
         `Parent Email: ${parentEmail}`,
@@ -456,7 +456,7 @@
       resetBtn.addEventListener('click', () => {
         form.reset();
         userManuallySelectedTrack = false;
-        setAgeBand('Ages 5–8');
+        setAgeBand('Ages 5 to 8');
         clearError();
         confirmation.hidden = true;
         form.hidden = false;

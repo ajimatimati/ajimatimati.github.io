@@ -39,7 +39,7 @@ const PROJECT_TYPES = [
   'Other',
 ];
 
-const TIMELINES = ['ASAP (2–4 weeks)', '1–2 months', 'Flexible'];
+const TIMELINES = ['ASAP (2 to 4 weeks)', '1 to 2 months', 'Flexible'];
 
 export function QuoteModal({
   open,
@@ -54,7 +54,7 @@ export function QuoteModal({
   const [selectedTypes, setSelectedTypes] = useState<string[]>([
     'Web Application',
   ]);
-  const [timeline, setTimeline] = useState('1–2 months');
+  const [timeline, setTimeline] = useState('1 to 2 months');
   const [details, setDetails] = useState('');
   const [error, setError] = useState('');
   const [dispatchedVia, setDispatchedVia] = useState<
@@ -110,7 +110,7 @@ export function QuoteModal({
     return lines.join('\n');
   };
 
-  const briefSubject = `Quote Request (${engagement}) — ${name.trim() || 'New Project'}`;
+  const briefSubject = `Quote Request (${engagement}) | ${name.trim() || 'New Project'}`;
 
   const validate = () => {
     if (!name.trim()) {
@@ -173,7 +173,7 @@ export function QuoteModal({
               Your move.
             </h2>
             <p className="mt-2.5 text-sm text-[#273C46] leading-relaxed">
-              Share a quick overview of what you need — I&rsquo;ll review your
+              Share a quick overview of what you need. I&rsquo;ll review your
               brief and get back to you with a clear scope and quote.
             </p>
           </div>

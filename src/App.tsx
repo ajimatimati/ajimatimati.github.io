@@ -89,7 +89,7 @@ export default function App() {
             <p>
               I&rsquo;ve spent over five years building production web
               applications, interactive learning platforms, and full-stack
-              digital products — combining systems-level analytical rigor with
+              digital products, combining systems-level analytical rigor with
               modern frontend and backend engineering.
             </p>
             <p>
@@ -99,7 +99,7 @@ export default function App() {
             </p>
             <p>
               Available for dedicated monthly partnerships and custom-scoped
-              builds — quoted transparently around your goals and timeline.
+              builds, quoted transparently around your goals and timeline.
             </p>
           </div>
 

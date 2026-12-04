@@ -45,7 +45,7 @@ export function ContactModal({
 
   if (!open) return null;
 
-  const subject = `${contextLabel} — Olalekan Ajimati`;
+  const subject = `${contextLabel} | Olalekan Ajimati`;
   const greeting =
     contextLabel === 'Monthly Partnership'
       ? 'Hi Olalekan, I saw your portfolio and would like to chat about a Monthly Partnership.'
@@ -221,7 +221,7 @@ export function ContactModal({
             onClick={onSwitchToQuote}
             className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#051A24] hover:opacity-70 transition-opacity shrink-0 cursor-pointer"
           >
-            Your move — quick brief
+            Your move: quick brief
             <ArrowRight className="w-3.5 h-3.5" />
           </button>
         </div>

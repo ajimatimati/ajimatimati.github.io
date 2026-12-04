@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ERRAND GLOBAL REAL ESTATE — ARCHITECTURAL MOTIONSITE
+   ERRAND GLOBAL REAL ESTATE | ARCHITECTURAL MOTIONSITE
    Palette:
      Midnight Slate:   #0C1722
      Travertine Stone: #F5F2EB
@@ -366,7 +366,7 @@ section[id] {
   transition: opacity 0.92s cubic-bezier(0.32, 0, 0.2, 1);
 }
 
-/* Continuous Silky Ken Burns Motion — Runs seamlessly across active & exiting cross-dissolve */
+/* Continuous Silky Ken Burns Motion: Runs seamlessly across active & exiting cross-dissolve */
 .hero-slide[data-slide="0"].is-active img,
 .hero-slide[data-slide="0"].is-exiting img {
   animation: kenBurnsInRight 4.4s linear forwards;

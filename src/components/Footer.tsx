@@ -81,7 +81,7 @@ export function Footer({ onOpenChat, onOpenQuote }: FooterProps) {
                 WhatsApp
               </a>
               <a
-                href={buildMailtoUrl('Project Inquiry — Olalekan Ajimati')}
+                href={buildMailtoUrl('Project Inquiry | Olalekan Ajimati')}
                 className="text-base text-[#051A24] hover:opacity-70 transition-opacity"
               >
                 Email
