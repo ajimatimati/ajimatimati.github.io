@@ -330,6 +330,7 @@
     const summaryEl = document.getElementById('confirmation-summary');
     const ledgerEl = document.getElementById('confirmation-ledger');
     const mailtoLink = document.getElementById('confirmation-mailto');
+    const whatsappLink = document.getElementById('confirmation-whatsapp');
     const resetBtn = document.getElementById('book-another-btn');
 
     if (!form || !confirmation || !hiddenAgeInput) return;
@@ -445,7 +446,17 @@
         `Preferred Time Zone: ${timezone}`,
         note ? `Student Notes: ${note}` : ''
       ].filter(Boolean);
-      mailtoLink.href = `mailto:stemulusclubs@gmail.com?subject=${subject}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+      const bodyStr = bodyLines.join('\n');
+      mailtoLink.href = `mailto:stemulusclubs@gmail.com?subject=${subject}&body=${encodeURIComponent(bodyStr)}`;
+      if (whatsappLink) {
+        const waText = `Hi STEMulus Kids Tech, I just requested a Free Discovery Session:\n${bodyStr}`;
+        whatsappLink.href = `https://wa.me/2348140432362?text=${encodeURIComponent(waText)}`;
+      }
+      try {
+        window.localStorage.setItem('stemulus_last_booking_v1', JSON.stringify({ parentName, parentEmail, ageBand, track, timezone, note }));
+      } catch {
+        // Ignore storage errors
+      }
 
       form.hidden = true;
       confirmation.hidden = false;
@@ -454,6 +465,11 @@
 
     if (resetBtn) {
       resetBtn.addEventListener('click', () => {
+        try {
+          window.localStorage.removeItem('stemulus_last_booking_v1');
+        } catch {
+          // Ignore storage errors
+        }
         form.reset();
         userManuallySelectedTrack = false;
         setAgeBand('Ages 5 to 8');

@@ -322,9 +322,14 @@
           </dl>
           <div class="estate-footer">
             <span class="estate-features-inline">${item.highlights}</span>
-            <button type="button" class="estate-action" data-inquire="${item.selectValue}">
-              Request Dossier &rarr;
-            </button>
+            <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+              <button type="button" class="estate-action estate-inspect-btn" data-inspect-id="${item.id}" style="opacity:0.8;">
+                Inspect Details
+              </button>
+              <button type="button" class="estate-action" data-inquire="${item.selectValue}">
+                Request Dossier &rarr;
+              </button>
+            </div>
           </div>
         </div>
       </article>
@@ -332,7 +337,14 @@
       )
       .join('');
 
-    portfolioGrid.querySelectorAll('.estate-action').forEach((btn) => {
+    portfolioGrid.querySelectorAll('.estate-inspect-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const estate = IBADAN_ESTATES.find((e) => e.id === btn.dataset.inspectId);
+        if (estate) openEstateModal(estate);
+      });
+    });
+
+    portfolioGrid.querySelectorAll('.estate-action[data-inquire]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const chosen = btn.dataset.inquire;
         if (estateSelect && chosen) {
@@ -349,6 +361,80 @@
       });
     });
   }
+
+  function openEstateModal(estate) {
+    let overlay = document.getElementById('estate-detail-modal');
+    if (!overlay) {
+      overlay = document.createElement('div');
+      overlay.id = 'estate-detail-modal';
+      overlay.setAttribute('role', 'dialog');
+      overlay.setAttribute('aria-modal', 'true');
+      overlay.style.cssText =
+        'position:fixed;inset:0;z-index:1000;background:rgba(15,13,11,0.72);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:20px;';
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) closeEstateModal();
+      });
+      document.body.appendChild(overlay);
+    }
+
+    const waMsg = encodeURIComponent(
+      `Hello Errand Global Advisory, I would like to request the verified dossier and schedule an inspection for ${estate.name} (${estate.district}, ${estate.price}).`
+    );
+
+    overlay.innerHTML = `
+      <div style="background:#FAF8F5;color:#171513;max-width:620px;width:100%;border-radius:16px;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,0.35);max-height:90vh;overflow-y:auto;">
+        <div style="position:relative;height:220px;overflow:hidden;background:#171513;">
+          <img src="${estate.image}" alt="${estate.name}" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <button type="button" id="estate-modal-close" aria-label="Close estate details" style="position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:999px;border:none;background:rgba(23,21,19,0.8);color:#FAF8F5;font-size:18px;cursor:pointer;">&times;</button>
+        </div>
+        <div style="padding:28px;">
+          <p style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#8A6D46;margin:0 0 8px;">${estate.district}, Ibadan · ${estate.type}</p>
+          <h3 style="font-size:26px;margin:0 0 10px;line-height:1.2;">${estate.name}</h3>
+          <p style="font-size:14px;line-height:1.65;color:#453E38;margin:0 0 20px;">${estate.summary}</p>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:16px;background:#F1ECE4;border-radius:10px;margin-bottom:18px;">
+            <div><span style="display:block;font-size:10px;text-transform:uppercase;letter-spacing:0.1em;color:#6E655D;">Footprint</span><strong style="font-size:14px;">${estate.footprint}</strong></div>
+            <div><span style="display:block;font-size:10px;text-transform:uppercase;letter-spacing:0.1em;color:#6E655D;">Title Document</span><strong style="font-size:14px;">${estate.titleDoc}</strong></div>
+            <div><span style="display:block;font-size:10px;text-transform:uppercase;letter-spacing:0.1em;color:#6E655D;">Allocation</span><strong style="font-size:14px;">${estate.price}</strong></div>
+          </div>
+          <p style="font-size:13px;color:#453E38;margin:0 0 22px;"><strong>Verified Highlights:</strong> ${estate.highlights}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" id="estate-modal-book" class="btn btn-bronze" style="cursor:pointer;">Book Site Inspection</button>
+            <a href="https://wa.me/2349032879632?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark" style="text-decoration:none;border:1px solid #171513;color:#171513;padding:12px 20px;border-radius:4px;font-size:13px;font-weight:600;">WhatsApp Advisory</a>
+          </div>
+        </div>
+      </div>
+    `;
+
+    overlay.hidden = false;
+    document.body.style.overflow = 'hidden';
+
+    const closeBtn = document.getElementById('estate-modal-close');
+    const bookBtn = document.getElementById('estate-modal-book');
+    if (closeBtn) closeBtn.addEventListener('click', closeEstateModal);
+    if (bookBtn) {
+      bookBtn.addEventListener('click', () => {
+        closeEstateModal();
+        if (estateSelect) estateSelect.value = estate.selectValue;
+        const advisory = document.getElementById('advisory');
+        if (advisory) advisory.scrollIntoView({ behavior: 'smooth' });
+        const nameInput = document.getElementById('client-name');
+        if (nameInput) window.setTimeout(() => nameInput.focus(), 420);
+      });
+    }
+  }
+
+  function closeEstateModal() {
+    const overlay = document.getElementById('estate-detail-modal');
+    if (overlay) {
+      overlay.hidden = true;
+      overlay.remove();
+    }
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeEstateModal();
+  });
 
   function setDistrictFilter(district) {
     activeDistrict = district;
@@ -419,7 +505,18 @@
       }
 
       formFeedback.classList.add('is-success');
-      formFeedback.textContent = `Inspection dossier logged for ${name} (${mode}, ${estate}). Our Ajibode advisory desk will reach you on ${phone} or you may call +234 903 287 9632 directly.`;
+      const waSummary = encodeURIComponent(
+        `Hello Errand Global, I just logged an inspection request:\nName: ${name}\nPhone: ${phone}\nEstate: ${estate}\nMode: ${mode}`
+      );
+      formFeedback.innerHTML = `Inspection dossier logged for <strong>${name}</strong> (${mode}, ${estate}). Our Ajibode desk will reach you on ${phone}, or <a href="https://wa.me/2349032879632?text=${waSummary}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:600;color:inherit;">send immediately on WhatsApp</a>.`;
+      try {
+        window.localStorage.setItem(
+          'errand_last_inspection_v1',
+          JSON.stringify({ name, phone, estate, mode })
+        );
+      } catch {
+        // Ignore storage errors
+      }
       advisoryForm.reset();
     });
   }

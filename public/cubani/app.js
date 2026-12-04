@@ -662,13 +662,42 @@
       if (stEl) stEl.textContent = streamVal;
       if (cohEl) cohEl.textContent = cohortVal;
 
+      try {
+        window.localStorage.setItem(
+          'cubani_last_dossier_v1',
+          JSON.stringify({ nameVal: nameVal, streamVal: streamVal, cohortVal: cohortVal, refCode: refCode })
+        );
+      } catch (_err) {
+        // Ignore storage errors
+      }
+
       form.hidden = true;
       if (confirmedPanel) confirmedPanel.hidden = false;
     });
   }
 
+  const copyRefBtn = document.getElementById('btn-copy-ref');
+  if (copyRefBtn) {
+    copyRefBtn.addEventListener('click', function () {
+      const codeEl = document.getElementById('confirmed-code');
+      const code = codeEl ? codeEl.textContent.trim() : '';
+      if (code && navigator.clipboard) {
+        navigator.clipboard.writeText(code).catch(function () {});
+      }
+      copyRefBtn.textContent = 'Reference Copied';
+      setTimeout(function () {
+        copyRefBtn.textContent = 'Copy Reference Code';
+      }, 2200);
+    });
+  }
+
   if (resetBtn && form && confirmedPanel) {
     resetBtn.addEventListener('click', function () {
+      try {
+        window.localStorage.removeItem('cubani_last_dossier_v1');
+      } catch (_err) {
+        // Ignore storage errors
+      }
       form.reset();
       confirmedPanel.hidden = true;
       form.hidden = false;
