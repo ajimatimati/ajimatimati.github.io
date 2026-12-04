@@ -8,7 +8,7 @@ Every project in both the Infinite Marquee and Featured Work showcase plays an a
 
 1. **ṢỌRẸ́** ([Live](https://sore.ellomas.com/)) — Luxury ready-to-wear Yoruba fashion maison
 2. **PageStack** ([Live](https://pagestack.netlify.app/)) — Interactive 3D orbital monograph bookstore
-3. **STEMulus Kids Tech** ([Live](https://ajimatimati.github.io/stemulus-kids-tech/) · [Source](https://github.com/ajimatimati/stemulus-web-platform)) — Global youth coding & robotics mentorship platform
+3. **STEMulus Kids Tech** ([Live](https://stemuluskidstech.com/) · [Source](https://github.com/ajimatimati/stemulus-web-platform)) — Global 1-on-1 youth coding, robotics & AI mentorship platform
 4. **IncogniCare** ([Live](https://ajimatimati.github.io/incognicare/) · [Source](https://github.com/ajimatimati/IncorgniHealth)) — Privacy-first digital telehealth PWA
 5. **weTag** ([Live](https://ajimatimati.github.io/wetag/) · [Source](https://github.com/ajimatimati/wetag)) — Mobility, verified housing & SPV property technology platform
 6. **CUBANI** ([Live](https://ajimatimati.github.io/cubani/)) — Culinary, artisanal baking & clinical nutrition institute

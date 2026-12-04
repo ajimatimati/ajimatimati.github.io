@@ -1,7 +1,6 @@
 import { Button } from './components/Button';
 import { TestimonialSection } from './components/TestimonialSection';
 import { PricingSection } from './components/PricingSection';
-import { TestimonialCarousel } from './components/TestimonialCarousel';
 import { ProjectsSection } from './components/ProjectsSection';
 import { PartnerSection } from './components/PartnerSection';
 import { Footer } from './components/Footer';
@@ -70,7 +69,7 @@ export default function App() {
             <p>
               I&rsquo;ve spent over five years building production web
               applications, interactive learning platforms, and full-stack
-              digital products — combining public-health analytical rigor with
+              digital products — combining systems-level analytical rigor with
               modern frontend and backend engineering.
             </p>
             <p>
@@ -130,10 +129,7 @@ export default function App() {
         {/* 4. PRICING SECTION */}
         <PricingSection />
 
-        {/* 5. TESTIMONIAL CAROUSEL */}
-        <TestimonialCarousel />
-
-        {/* 6. PROJECTS SECTION */}
+        {/* 5. PROJECTS SECTION */}
         <ProjectsSection />
 
         {/* 7. PARTNER SECTION */}

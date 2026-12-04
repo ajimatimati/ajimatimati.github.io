@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Quote } from 'lucide-react';
+import { FEATURED_PROJECTS } from '../data/projects';
 import { useInViewAnimation } from '../hooks/useInViewAnimation';
 
 export function TestimonialSection() {
@@ -63,7 +64,7 @@ export function TestimonialSection() {
     <section
       id="about"
       ref={sectionRef}
-      className="py-12 md:py-16 px-6 max-w-2xl mx-auto text-center flex flex-col items-center"
+      className="py-12 md:py-16 px-6 max-w-3xl mx-auto text-center flex flex-col items-center"
     >
       {/* Quote Icon */}
       <div
@@ -75,14 +76,14 @@ export function TestimonialSection() {
 
       {/* Large Quote Text */}
       <blockquote
-        className={`text-[32px] md:text-[40px] lg:text-[44px] leading-[1.1] text-[#0D212C] tracking-tight ${
+        className={`max-w-2xl text-[32px] md:text-[40px] lg:text-[44px] leading-[1.1] text-[#0D212C] tracking-tight ${
           isInView ? 'animate-fade-in-up' : 'opacity-0'
         }`}
         style={{ animationDelay: '0.2s' }}
       >
         &ldquo;I engineer web products with{' '}
-        <span className="font-mondwest">clinical</span> rigor and bold visual
-        craft&rdquo;
+        <span className="font-mondwest">architectural</span> rigor and bold
+        visual craft&rdquo;
       </blockquote>
 
       {/* Author */}
@@ -95,22 +96,27 @@ export function TestimonialSection() {
         Olalekan Ajimati
       </p>
 
-      {/* Organizations / Experience Strip */}
+      {/* Shipped Platforms Strip */}
       <div
-        className={`mt-10 flex flex-wrap items-center justify-center gap-8 md:gap-12 text-slate-900 ${
+        className={`mt-10 w-full flex flex-col items-center ${
           isInView ? 'animate-fade-in-up' : 'opacity-0'
         }`}
         style={{ animationDelay: '0.4s' }}
       >
-        <span className="inline-block min-w-[96px] text-[24px] font-medium tracking-tight text-slate-900">
-          STEMulus
-        </span>
-        <span className="inline-block min-w-[83px] text-[24px] font-medium tracking-tight text-slate-900">
-          WHO
-        </span>
-        <span className="inline-block min-w-[110px] text-[24px] font-medium tracking-tight text-slate-900">
-          IncogniCare
-        </span>
+        <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#273C46]/65 mb-5">
+          Selected platforms shipped
+        </p>
+        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 md:gap-x-10 text-slate-900">
+          {FEATURED_PROJECTS.map((project) => (
+            <a
+              key={project.id}
+              href={`#project-${project.id}`}
+              className="text-[20px] md:text-[22px] font-medium tracking-tight text-slate-900 hover:opacity-60 transition-opacity"
+            >
+              {project.name}
+            </a>
+          ))}
+        </div>
       </div>
 
       {/* Parallax Editorial Workspace Image */}

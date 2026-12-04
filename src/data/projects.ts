@@ -40,7 +40,7 @@ export const MARQUEE_PROJECTS: MarqueeProject[] = [
     title: 'STEMulus Kids Tech',
     video: `${base}videos/stemulus.mp4`,
     poster: `${base}projects/stemulus.webp`,
-    alt: 'STEMulus Kids Tech global coding and robotics mentorship motion platform',
+    alt: 'STEMulus Kids Tech live platform showcasing interactive 3D robot assembly hero and curriculum sections',
   },
   {
     id: 'incognicare',
@@ -99,12 +99,12 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     id: 'stemulus-kids-tech',
     name: 'STEMulus Kids Tech',
     description:
-      'Educational business platform and global brand experience for 1-on-1 youth coding, robotics, and AI mentorship — pairing flush 3D robotics video storytelling with interactive age-band pathways.',
-    stack: ['Motion Architecture', 'HTML5 Video', 'Role Dashboards', 'Brand Systems'],
+      'Live 1-on-1 online coding, robotics, and AI mentorship platform for kids aged 5–17 — featuring a scroll-reactive 3D assembling robot hero, interactive curriculum carousel, and student project showcase.',
+    stack: ['Motion Architecture', '3D Video Scrub', 'Curriculum UI', 'Brand Systems'],
     video: `${base}videos/stemulus.mp4`,
     poster: `${base}projects/stemulus.webp`,
-    alt: 'STEMulus Kids Tech revamped motion hero with integrated robotics showcase',
-    liveUrl: 'https://ajimatimati.github.io/stemulus-kids-tech/',
+    alt: 'STEMulus Kids Tech live platform showcasing interactive 3D robot assembly hero and curriculum sections',
+    liveUrl: 'https://stemuluskidstech.com/',
     repoUrl: 'https://github.com/ajimatimati/stemulus-web-platform',
   },
   {

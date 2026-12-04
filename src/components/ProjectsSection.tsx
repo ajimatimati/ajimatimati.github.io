@@ -48,8 +48,9 @@ function ProjectItem({ project }: { project: FeaturedProject }) {
 
   return (
     <article
+      id={`project-${project.id}`}
       ref={ref}
-      className={`w-full ${isInView ? 'animate-fade-in-up' : 'opacity-0'}`}
+      className={`w-full scroll-mt-12 ${isInView ? 'animate-fade-in-up' : 'opacity-0'}`}
       style={{ animationDelay: '0.1s' }}
     >
       {/* Text Block Offset Left */}
@@ -117,7 +118,7 @@ function ProjectItem({ project }: { project: FeaturedProject }) {
 
 export function ProjectsSection() {
   return (
-    <section id="work" className="w-full max-w-[1200px] mx-auto px-6 py-12">
+    <section id="work" className="w-full max-w-[1200px] mx-auto px-6 pt-16 pb-12">
       <div className="flex flex-col gap-16 md:gap-20">
         {FEATURED_PROJECTS.map((project) => (
           <ProjectItem key={project.id} project={project} />
